@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         أدوات الأستاذ خليل — نور والبوابة
 // @namespace    khalil-tools-noor
-// @version      1.4.1
-// @description  ناقل الدرجات ومنظّم التصدير بتكامل كامل: ملف تصدير نور الخام والمنظّم وExcel العادي في نور والبوابة بتوحيد دلالي للمستمر والنهائي والمجموع وأوراق تفصيلية بوضعها الطبيعي السابق وأوراق «للبوابة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات تصلح للكنترول أو الإدارة أو مخلص درجات وتملأ طباعتها صفحة A4 العمودية كاملة بهوامش ضيقة وخط Tahoma 14 دون تعديل يدوي، ومنظّم التصدير مبسّط لتنظيم ملف التصدير فقط بزرّي «تنظيم وتنزيل Excel/PDF» في شريط ثابت أعلى لوحته، وتحضير ياسمين ومهام نور ومساعد نور (تسليمات ونتائج بإرفاق ملف تصدير نور ببنيتيه المؤكدتين وبطاقات لم يسلّموا لكل شعبة وتعليقات ورسائل، ولوحاتها بشريط عنوان ثابت وتصغير واستعادة وإغلاق من أي موضع تمرير) داخل نور وبوابة وزارة التعليم بزر عائم «أدوات خليل»؛ معالجة محلية وحفظ يدوي وتحديث تلقائي عبر GitHub.
+// @version      1.4.2
+// @description  ناقل الدرجات ومنظّم التصدير بتكامل كامل: ملف تصدير نور الخام والمنظّم وExcel العادي في نور والبوابة بتوحيد دلالي للمستمر والنهائي والمجموع وأوراق استمارة رئيسية تفصيلية بخط Tahoma 13.5 وصفوف أطول تتنفس تملأ صفحة A4 العمودية الواحدة كاملة بهوامش ضيقة للفحص والمراجعة المطبوعة وأوراق «للبوابة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات تصلح للكنترول أو الإدارة أو مخلص درجات وتملأ طباعتها صفحة A4 العمودية كاملة بهوامش ضيقة وخط Tahoma 14 دون تعديل يدوي، ومنظّم التصدير مبسّط لتنظيم ملف التصدير فقط بزرّي «تنظيم وتنزيل Excel/PDF» في شريط ثابت أعلى لوحته، وتحضير ياسمين ومهام نور ومساعد نور (تسليمات ونتائج بإرفاق ملف تصدير نور ببنيتيه المؤكدتين وبطاقات لم يسلّموا لكل شعبة وتعليقات ورسائل، ولوحاتها بشريط عنوان ثابت وتصغير واستعادة وإغلاق من أي موضع تمرير) داخل نور وبوابة وزارة التعليم بزر عائم «أدوات خليل»؛ معالجة محلية وحفظ يدوي وتحديث تلقائي عبر GitHub.
 // @author       الأستاذ خليل البلوشي
 // @match        *://lms.moe.gov.om/*
 // @match        *://moe.gov.om/*
@@ -14,14 +14,14 @@
 // ==/UserScript==
 
 /* أدوات الأستاذ خليل للوحي والهاتف (Firefox + Tampermonkey)،
-   الإصدار 1.4.1. يضم الأدوات الخمس بنواها نفسها المستخدمة في
+   الإصدار 1.4.2. يضم الأدوات الخمس بنواها نفسها المستخدمة في
    أزرار المفضلة، ولوحاتها بشريط عنوان ثابت أعلى اللوحة فيه
    زرّا تصغير «—» وإغلاق «×» لا يختفيان بالتمرير، والتصغير
    يطوي اللوحة لشريط أسفل الشاشة و«استعادة» تعيدها بحالتها.
    الأدوات: ناقل الدرجات (تكامل كامل مع تصدير نور الخام والمنظّم والبوابة)،
    منظّم التصدير (تنظيم ملف التصدير فقط: معاينة مختصرة وتحقق من
    المجاميع، وزرّا «تنظيم وتنزيل Excel/PDF» في شريط ثابت أعلى
-   اللوحة، وكشف Excel بأوراق درجات تفصيلية بوضعها السابق
+   اللوحة، وكشف Excel بأوراق استمارة رئيسية تفصيلية مكبّرة الخط
    وأوراق «للبوابة» مستقلة لكل شعبة بعدد الشعب فقط دون
    مجمعة ولا ملخص ولا ملحوظات، تصلح للكنترول أو الإدارة أو
    مخلص درجات وتملأ طباعتها صفحة A4 العمودية كاملة بهوامش
@@ -40,7 +40,7 @@
 try{
 (function tabletLauncher(runTransfer,runOrganizer,runYasmin,runTasks,runAssistant,embeddedUpdateUrl){
 'use strict';
-var VERSION='1.4.1';
+var VERSION='1.4.2';
 try{console.info('[أدوات الأستاذ خليل] الإصدار '+VERSION+
  ' يعمل على '+location.hostname+
  (window.top!==window.self?' (داخل إطار)':'')+'.');}catch(e){}
@@ -1311,13 +1311,17 @@ hasFinal:!!finalCol,hasCont:true,source:'pdf'},records,
 ['تنبيه أسماء PDF: الأسماء مستخرجة من نص PDF وقد تحمل عيوب استخراج (مسافات داخل الكلمة أو همزات) رغم التطبيع الحذر؛ راجعها في الكشف المنظم، وملف Excel المصدّر من نور أدق للأسماء.']);
 }
 /* ---------- كتابة XLSX ----------
-أنماط مزدوجة: 0-26 للأوراق التفصيلية بوضعها الطبيعي قبل
-1.4.1 (Calibri 11)، و27-53 نسختها لأوراق البوابة بخط
-Tahoma 14 العمودي الممتلئ لصفحة A4 (إزاحة +27). */
+أنماط ثلاثية: 0-26 الأساس (خطها الأول Calibri 11 هو خط
+المصنف الافتراضي الذي تُقاس به وحدات عرض الأعمدة، فلا يُمسّ)،
+و27-53 نسختها لأوراق البوابة بخط Tahoma 14 العمودي الممتلئ
+لصفحة A4 كما في 1.4.1 (إزاحة +27)، و54-80 نسختها لأوراق
+الاستمارة الرئيسية التفصيلية من 1.4.2 بخط Tahoma 13.5
+وصفوف أطول تتنفس للفحص والمراجعة المطبوعة (إزاحة +54)،
+مع انكماش الاسم الطويل والرقم العريض بدل الاقتطاع. */
 const STYLES='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'+
 '<numFmts count="2"><numFmt numFmtId="164" formatCode="0.##"/><numFmt numFmtId="165" formatCode="0.00"/></numFmts>'+
-'<fonts count="16">'+
+'<fonts count="24">'+
 '<font><sz val="11"/><name val="Calibri"/><color rgb="FF1C2B2A"/></font>'+
 '<font><b/><sz val="16"/><name val="Calibri"/><color rgb="FF0B4F4A"/></font>'+
 '<font><b/><sz val="12"/><name val="Calibri"/><color rgb="FF7A5C14"/></font>'+
@@ -1334,6 +1338,14 @@ const STYLES='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<font><sz val="13"/><name val="Tahoma"/><color rgb="FF33413E"/></font>'+
 '<font><i/><sz val="11.5"/><name val="Tahoma"/><color rgb="FF5A6B68"/></font>'+
 '<font><b/><sz val="14"/><name val="Tahoma"/><color rgb="FF1C2B2A"/></font>'+
+'<font><sz val="13.5"/><name val="Tahoma"/><color rgb="FF1C2B2A"/></font>'+
+'<font><b/><sz val="16"/><name val="Tahoma"/><color rgb="FF0B4F4A"/></font>'+
+'<font><b/><sz val="13.5"/><name val="Tahoma"/><color rgb="FF7A5C14"/></font>'+
+'<font><b/><sz val="10"/><name val="Tahoma"/><color rgb="FFFFFFFF"/></font>'+
+'<font><b/><sz val="13"/><name val="Tahoma"/><color rgb="FF0B4F4A"/></font>'+
+'<font><sz val="10.5"/><name val="Tahoma"/><color rgb="FF33413E"/></font>'+
+'<font><i/><sz val="11"/><name val="Tahoma"/><color rgb="FF5A6B68"/></font>'+
+'<font><b/><sz val="13.5"/><name val="Tahoma"/><color rgb="FF1C2B2A"/></font>'+
 '</fonts>'+
 '<fills count="9">'+
 '<fill><patternFill patternType="none"/></fill>'+
@@ -1352,7 +1364,7 @@ const STYLES='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 ['left','right','top','bottom'].map(s=>'<'+s+' style="thin"><color rgb="FFB98A2F"/></'+s+'>').join('')+
 '</border></borders>'+
 '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'+
-'<cellXfs count="54">'+
+'<cellXfs count="81">'+
 '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'+ /*0 default*/
 '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*1 title*/
 '<xf numFmtId="0" fontId="2" fillId="4" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*2 subtitle*/
@@ -1407,6 +1419,33 @@ const STYLES='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<xf numFmtId="0" fontId="8" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment horizontal="right" vertical="center" wrapText="1"/></xf>'+ /*51 بوابة*/
 '<xf numFmtId="164" fontId="15" fillId="4" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>'+ /*52 بوابة*/
 '<xf numFmtId="165" fontId="15" fillId="4" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>'+ /*53 بوابة*/
+'<xf numFmtId="0" fontId="16" fillId="0" borderId="0" xfId="0"/>'+ /*54 تفصيلية*/
+'<xf numFmtId="0" fontId="17" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*55 تفصيلية*/
+'<xf numFmtId="0" fontId="18" fillId="4" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*56 تفصيلية*/
+'<xf numFmtId="0" fontId="21" fillId="8" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*57 تفصيلية*/
+'<xf numFmtId="0" fontId="19" fillId="2" borderId="2" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*58 تفصيلية*/
+'<xf numFmtId="0" fontId="19" fillId="3" borderId="2" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*59 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="right" vertical="center" indent="1" shrinkToFit="1"/></xf>'+ /*60 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="5" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="right" vertical="center" indent="1" shrinkToFit="1"/></xf>'+ /*61 تفصيلية*/
+'<xf numFmtId="164" fontId="16" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*62 تفصيلية*/
+'<xf numFmtId="164" fontId="16" fillId="5" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*63 تفصيلية*/
+'<xf numFmtId="164" fontId="23" fillId="6" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*64 تفصيلية*/
+'<xf numFmtId="164" fontId="23" fillId="6" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*65 تفصيلية*/
+'<xf numFmtId="164" fontId="16" fillId="7" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*66 تفصيلية*/
+'<xf numFmtId="0" fontId="23" fillId="4" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>'+ /*67 تفصيلية*/
+'<xf numFmtId="165" fontId="23" fillId="4" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*68 تفصيلية*/
+'<xf numFmtId="0" fontId="22" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment horizontal="right" vertical="center" wrapText="1"/></xf>'+ /*69 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*70 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="5" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*71 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>'+ /*72 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="5" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>'+ /*73 تفصيلية*/
+'<xf numFmtId="165" fontId="16" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*74 تفصيلية*/
+'<xf numFmtId="165" fontId="16" fillId="5" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*75 تفصيلية*/
+'<xf numFmtId="0" fontId="23" fillId="4" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>'+ /*76 تفصيلية*/
+'<xf numFmtId="0" fontId="20" fillId="6" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="right" vertical="center"/></xf>'+ /*77 تفصيلية*/
+'<xf numFmtId="0" fontId="16" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="right" vertical="center" wrapText="1"/></xf>'+ /*78 تفصيلية*/
+'<xf numFmtId="164" fontId="23" fillId="4" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*79 تفصيلية*/
+'<xf numFmtId="165" fontId="23" fillId="4" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" shrinkToFit="1"/></xf>'+ /*80 تفصيلية*/
 '</cellXfs>'+
 '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>'+
 '</styleSheet>';
@@ -1447,7 +1486,7 @@ return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<pane ySplit="'+o.freeze+'" topLeftCell="A'+(o.freeze+1)+'" activePane="bottomLeft" state="frozen"/>'+
 '<selection pane="bottomLeft" activeCell="A'+(o.freeze+1)+'" sqref="A'+(o.freeze+1)+'"/>'+
 '</sheetView></sheetViews>'+
-'<sheetFormatPr defaultRowHeight="'+(o.legacy?15:20)+'"/>'+
+'<sheetFormatPr defaultRowHeight="'+(o.legacy?19:20)+'"/>'+
 '<cols>'+o.widths.map((w,i)=>'<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+w+'" customWidth="1"/>').join('')+'</cols>'+
 '<sheetData>'+o.rows.join('')+'</sheetData>'+
 (o.filter?'<autoFilter ref="'+o.filter+'"/>':'')+
@@ -1455,9 +1494,7 @@ return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 o.merges.map(m=>'<mergeCell ref="'+m+'"/>').join('')+'</mergeCells>':'')+
 '<printOptions horizontalCentered="1"/>'+
 (o.legacy
-?(o.orientation==='landscape'
-?'<pageMargins left="0.25" right="0.25" top="0.35" bottom="0.35" header="0.15" footer="0.15"/>'
-:'<pageMargins left="0.2" right="0.2" top="0.3" bottom="0.3" header="0.12" footer="0.12"/>')
+?'<pageMargins left="0.2" right="0.2" top="0.2" bottom="0.3" header="0.1" footer="0.15"/>'
 :'<pageMargins left="0.2" right="0.2" top="0.3" bottom="0.3" header="0.15" footer="0.15"/>')+
 '<pageSetup paperSize="9" orientation="'+(o.orientation==='landscape'?'landscape':'portrait')+
 '" fitToWidth="1" fitToHeight="'+(o.fitHeight==null?1:o.fitHeight)+'"/>'+
@@ -1475,58 +1512,84 @@ function classSheet(data,group,orientation){
 const tools=data.tools,nTools=tools.length,hasFinal=data.hasFinal;
 const portrait=orientation!=='landscape';
 const contCol=2+nTools,finalCol=contCol+1,totalCol=hasFinal?finalCol+1:contCol,ncols=totalCol+1;
-const L=colLetter,lastCol=L(totalCol);
-/* عمودي: اسم الطالب الأوسع، وأعمدة درجات ضيقة تلتف عناوينها،
-فيتسع كل طلبة الشعبة لصفحة A4 واحدة دون اقتطاع أسماء أو أعمدة */
-const widths=portrait
-?[5,nTools<=6?32:30,...tools.map(()=>nTools<=6?10:nTools<=8?9:8),12.5,
-...(hasFinal?[11.5,11.5]:[])]
-:[6.5,32,...tools.map(t=>Math.min(19,Math.max(13,11+t.name.length*0.55))),16,
-...(hasFinal?[15,15]:[])];
-const rows=[],merges=['A1:'+lastCol+'1','A2:'+lastCol+'2','A3:'+lastCol+'3'];
+const L=colLetter,lastCol=L(totalCol),S=54;
+/* الاستمارة الرئيسية التفصيلية بخط Tahoma 13.5 وصفوف تتنفس
+للفحص والمراجعة المطبوعة ووضع العلامات: عرض الأعمدة
+مجموعُه يملأ عرض صفحة A4 بهوامش ضيقة عند مقياس 100%
+(منطقة طباعة عمودية نحو 7.87 بوصة = 756 بكسل، وعرض
+العمود بالبكسل = وحداته×7+5)، واسم الطالب الأوسع
+وأعمدة الأدوات بحسب طول عناوينها الملتفة، فلا يصغّر
+Excel الجدولَ ليلائم الصفحة كما كان يفعل بخط 11. */
+const printWpx=portrait?756:1084,printH=portrait?806:559;
+const base=[portrait?3.4:4.5,portrait?28.2:34,
+...tools.map(t=>(portrait?5.7:8.2)+Math.min(2.6,t.name.length*0.09)+
+Math.max(0,Math.max(...t.name.split(' ').map(w=>w.length))-7)*0.45),
+portrait?7.8:10,...(hasFinal?[portrait?7:9,portrait?7.4:9.5]:[])];
+const sumUnits=(printWpx-5*ncols)/7*0.998;
+const baseSum=base.reduce((a,w)=>a+w,0);
+const widths=base.map(w=>Math.round(w*sumUnits/baseSum*100)/100);
 const title=data.meta.formTitle||('كشف درجات '+(data.meta.subject||''));
-rows.push(mergedRow(1,portrait?36:30,1,title,ncols));
 const sub=['المادة: '+(data.meta.subject||'—')];
 if(group.grade)sub.push('الصف: '+group.grade);
 sub.push(/^شعبة/.test(group.section)?group.section:'الشعبة: '+group.section);
-rows.push(mergedRow(2,portrait?28:24,2,sub.join('   |   '),ncols));
+const subText=sub.join('   |   ');
 const metaParts=[];
 if(data.meta.school)metaParts.push('المدرسة: '+data.meta.school);
 if(data.meta.semester)metaParts.push(data.meta.semester);
 metaParts.push('عدد الطلبة: '+group.count);
 if(data.meta.exportStamp)metaParts.push('تاريخ التصدير: '+data.meta.exportStamp);
 if(data.meta.teacher)metaParts.push('المعلم: '+data.meta.teacher);
-rows.push(mergedRow(3,portrait?34:22,3,metaParts.join('   |   '),ncols));
+const metaText=metaParts.join('   |   ');
 const headers=['م','اسم الطالب',...tools.map(t=>t.name+' ('+t.max+')'),
 'مجموع التقويم المستمر ('+data.contMax+')',
 ...(hasFinal?['الامتحان النهائي'+(data.finalMax!=null?' ('+data.finalMax+')':''),
 'المجموع الكلي'+(data.totalMax!=null?' ('+data.totalMax+')':'')]:[])];
-rows.push(rowXml(4,portrait?56:38,headers.map((h,c)=>cStr(L(c)+'4',c>=contCol?5:4,h))));
+/* ارتفاعات الترويسة من طول نصوصها وعرض أعمدتها، فلا تُقتطع
+العناوين الملتفة ولا يضيع فراغ في صفوف الطلبة */
+const titleH=Math.ceil(title.length/(portrait?70:100))>1?46:30;
+const subH=Math.ceil(subText.length/(portrait?60:86))>1?40:26;
+const metaH=Math.ceil(metaText.length/(portrait?108:154))>1?36:22;
+const headerLines=Math.max(...headers.map((h,c)=>
+Math.ceil(h.length*4.9/((widths[c]*7+5)*0.75)*1.06)));
+const headerH=Math.min(86,Math.max(portrait?50:42,headerLines*14+10));
+const headH=titleH+subH+metaH+headerH;
+/* ارتفاع صف الطالب (والمتوسط مثله) محسوب بعدد طلبة الشعبة
+ليملأ ارتفاع الصفحة دون فيض لصفحة ثانية ودون حشر:
+شعبة 33 طالبًا عموديًا صفّها نحو 18 نقطة بخط 13.5.
+وإن زاد العدد كثيرًا بقي الخط مقروءًا وامتدت الاستمارة
+امتدادًا منظمًا بعناوين مكررة، بدل تصغيرها كلها لصفحة
+واحدة؛ والملاءمة 1×1 لا تُبقى إلا إن كان تصغيرها طفيفًا
+يبقي الخط الفعلي نحو 13 فأكثر. */
+const rowH=Math.min(32,Math.max(17,(printH*0.985-headH)/(group.count+1)));
+const fitHeight=printH/(headH+(group.count+1)*rowH)>=0.94?1:0;
+const rows=[],merges=['A1:'+lastCol+'1','A2:'+lastCol+'2','A3:'+lastCol+'3'];
+rows.push(mergedRow(1,titleH,S+1,title,ncols));
+rows.push(mergedRow(2,subH,S+2,subText,ncols));
+rows.push(mergedRow(3,metaH,S+3,metaText,ncols));
+rows.push(rowXml(4,headerH,headers.map((h,c)=>cStr(L(c)+'4',S+(c>=contCol?5:4),h))));
 const first=5,last=first+group.count-1;
 group.students.forEach((s,i)=>{
 const r=first+i,alt=i%2===1,cells=[];
-cells.push(cNum('A'+r,alt?19:18,i+1));
-cells.push(cStr('B'+r,alt?7:6,s.name));
+cells.push(cNum('A'+r,S+(alt?19:18),i+1));
+cells.push(cStr('B'+r,S+(alt?7:6),s.name));
 s.tools.forEach((v,t)=>{
-cells.push(v==null?cBlank(L(2+t)+r,alt?9:8):cNum(L(2+t)+r,alt?9:8,v));
+cells.push(v==null?cBlank(L(2+t)+r,S+(alt?9:8)):cNum(L(2+t)+r,S+(alt?9:8),v));
 });
 /* بأوزان تُكتب قيم المستمر كما في التصدير، وإلا معادلة مجموع الأدوات */
 cells.push(data.weighted
-?(s.cont==null?cBlank(L(contCol)+r,10):cNum(L(contCol)+r,10,s.cont))
-:cFormula(L(contCol)+r,10,'IF(COUNT('+L(2)+r+':'+L(1+nTools)+r+')=0,"",SUM('+L(2)+r+':'+L(1+nTools)+r+'))',
+?(s.cont==null?cBlank(L(contCol)+r,S+10):cNum(L(contCol)+r,S+10,s.cont))
+:cFormula(L(contCol)+r,S+10,'IF(COUNT('+L(2)+r+':'+L(1+nTools)+r+')=0,"",SUM('+L(2)+r+':'+L(1+nTools)+r+'))',
 s.cont==null?'':s.cont));
 if(hasFinal){
-cells.push(s.final==null?cBlank(L(finalCol)+r,12):cNum(L(finalCol)+r,12,s.final));
-cells.push(cFormula(L(totalCol)+r,10,
+cells.push(s.final==null?cBlank(L(finalCol)+r,S+12):cNum(L(finalCol)+r,S+12,s.final));
+cells.push(cFormula(L(totalCol)+r,S+10,
 'IF('+L(contCol)+r+'="","",'+L(contCol)+r+'+'+L(finalCol)+r+')',
 s.cont==null?'':s.cont+(s.final||0)));
 }
-/* الاسم الطويل يلتف على سطرين بارتفاع أكبر بدل أن يُقتطع */
-const nameLines=portrait?Math.ceil(s.name.length/(widths[1]*1.02)):1;
-rows.push(rowXml(r,portrait?(nameLines>1?31:20):19.5,cells));
+rows.push(rowXml(r,Math.round(rowH*100)/100,cells));
 });
 const avgRow=last+1;
-const avgCells=[cStr('A'+avgRow,13,'المتوسط'),cBlank('B'+avgRow,13)];
+const avgCells=[cStr('A'+avgRow,S+13,'المتوسط'),cBlank('B'+avgRow,S+13)];
 merges.push('A'+avgRow+':B'+avgRow);
 for(let c=2;c<=totalCol;c++){
 const col=L(c);
@@ -1534,12 +1597,12 @@ const f='IF(COUNT('+col+first+':'+col+last+')=0,"—",AVERAGE('+col+first+':'+co
 const vals=group.students.map(s=>c<contCol?s.tools[c-2]
 :c===contCol?s.cont:c===finalCol?s.final
 :(s.cont==null?null:s.cont+(s.final||0))).filter(v=>v!=null);
-avgCells.push(cFormula(col+avgRow,14,f,
+avgCells.push(cFormula(col+avgRow,S+14,f,
 vals.length?vals.reduce((a,v)=>a+v,0)/vals.length:'—'));
 }
-rows.push(rowXml(avgRow,21,avgCells));
+rows.push(rowXml(avgRow,Math.round(rowH*100)/100,avgCells));
 return{xml:sheetXml({widths,rows,merges,freeze:4,lastRow:avgRow,legacy:true,tabColor:'0B4F4A',
-orientation,footerLabel:group.sheetName||group.label,filter:'A4:'+lastCol+last}),
+orientation,footerLabel:group.sheetName||group.label,filter:'A4:'+lastCol+last,fitHeight}),
 printTitles:'$1:$4',printArea:'$A$1:$'+lastCol+'$'+avgRow,
 first,last,contCol:L(contCol),finalCol:hasFinal?L(finalCol):null};
 }
@@ -1666,10 +1729,11 @@ return out;
 }
 function buildWorkbook(data,orientation){
 const orient=orientation==='landscape'?'landscape':'portrait';
-/* ملف Excel: أوراق الدرجات التفصيلية لكل شعبة بوضعها الطبيعي
-قبل 1.4.1 وباتجاه اختيار المعلم، وأوراق «للبوابة» مستقلة
-لكل شعبة بعدد الشعب فقط عمودية A4 تملأ الصفحة. لا ورقة
-ملخص ولا ورقة بوابة مجمعة ولا ملحوظات أو تعليقات. */
+/* ملف Excel: أوراق الاستمارة الرئيسية التفصيلية لكل شعبة
+بخط Tahoma 13.5 وصفوف أطول تملأ صفحة A4 الواحدة كاملة
+وباتجاه اختيار المعلم، وأوراق «للبوابة» مستقلة لكل شعبة
+بعدد الشعب فقط عمودية A4 تملأ الصفحة كما في 1.4.1.
+لا ورقة ملخص ولا ورقة بوابة مجمعة ولا ملحوظات أو تعليقات. */
 const used=new Set();
 const portalNames=data.groups.map(group=>portalSectionName(group,used));
 const infos=data.groups.map((group,i)=>{
@@ -1784,8 +1848,11 @@ xCursor-=w;colX.push({x:xCursor,w});
 }
 const headerH=portrait?196:118;
 const availH=H-top-headerH-(portrait?270:250);
-const rowH=Math.min(portrait?84:80,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
-const fontSize=Math.max(26,Math.min(portrait?46:44,rowH*(portrait?0.55:0.54)));
+const rowH=Math.min(portrait?88:84,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
+/* خط الأسماء والدرجات كبير للفحص والمراجعة: نحو 13.5 نقطة
+في شعبة 33 طالبًا عموديًا (56 بكسل عند 300dpi)، ويصغّر
+تلقائيًا في الخلية الضيقة أو الشعبة الكبيرة دون اقتطاع */
+const fontSize=Math.max(26,Math.min(portrait?56:52,rowH*(portrait?0.72:0.68)));
 const drawCell=(ci,y,h,text,opts)=>{
 const{x,w}=colX[ci];
 ctx.fillStyle=opts.fill;ctx.fillRect(x,y,w,h);
@@ -2197,7 +2264,7 @@ preview.append(el('p',(!d.hasFinal
 :d.finalRecorded===0
 ?'الامتحان النهائي صفر للجميع في التصدير، فسيُترك فارغًا في كشف Excel المنظم لتكتبه لاحقًا ويُحسب المجموع الكلي تلقائيًا. '
 :'')+
-'اضغط «تنظيم وتنزيل Excel» أو «تنظيم وتنزيل PDF» في الشريط الثابت أعلى اللوحة: Excel بمعادلات حية وفيه أوراق الدرجات التفصيلية لكل شعبة بوضعها الطبيعي السابق وأوراق «للبوابة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات، بترويسة مختصرة تصلح للكنترول أو الإدارة أو مخلص درجات وجاهزة للإرفاق في ناقل الدرجات داخل البوابة، وطباعتها صفحة A4 عمودية واحدة بكامل الصفحة وبهوامش ضيقة، وPDF جاهز للطباعة كما هو بصفحة ملخص وصفحة A4 لكل شعبة تضم كل طلبتها دون الرقم المدني، باتجاه الطباعة المختار في الشريط نفسه (عمودي افتراضيًا).','small'));
+'اضغط «تنظيم وتنزيل Excel» أو «تنظيم وتنزيل PDF» في الشريط الثابت أعلى اللوحة: Excel بمعادلات حية وفيه أوراق الاستمارة الرئيسية التفصيلية لكل شعبة بخط Tahoma 13.5 وصفوف أطول تتنفس تملأ صفحة A4 العمودية الواحدة كاملة بهوامش ضيقة للفحص والمراجعة المطبوعة وأوراق «للبوابة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات، بترويسة مختصرة تصلح للكنترول أو الإدارة أو مخلص درجات وجاهزة للإرفاق في ناقل الدرجات داخل البوابة، وطباعتها صفحة A4 عمودية واحدة بكامل الصفحة وبهوامش ضيقة، وPDF جاهز للطباعة كما هو بصفحة ملخص وصفحة A4 لكل شعبة تضم كل طلبتها دون الرقم المدني، باتجاه الطباعة المختار في الشريط نفسه (عمودي افتراضيًا).','small'));
 }
 fileInput.addEventListener('change',async function(){
 var file=fileInput.files&&fileInput.files[0];
@@ -2233,7 +2300,7 @@ try{
 download(Org.buildWorkbook(data,orient),
 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 'كشف-درجات-نور-منظم.xlsx');
-show('ok','نُزّل «كشف-درجات-نور-منظم.xlsx»: أوراق الدرجات التفصيلية لكل شعبة بوضعها الطبيعي السابق، وأوراق «للبوابة — الشعبة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات، تصلح للكنترول أو الإدارة أو مخلص درجات، وطباعتها صفحة A4 عمودية واحدة بكامل الصفحة وبهوامش ضيقة وخط Tahoma 14 دون أي تعديل يدوي. افتحه وراجعه قبل الطباعة أو المشاركة.');
+show('ok','نُزّل «كشف-درجات-نور-منظم.xlsx»: أوراق الاستمارة الرئيسية التفصيلية لكل شعبة بخط Tahoma 13.5 وصفوف أطول تتنفس تملأ صفحة A4 العمودية الواحدة كاملة بهوامش ضيقة للفحص والمراجعة المطبوعة، وأوراق «للبوابة — الشعبة» مستقلة لكل شعبة بعدد الشعب فقط دون مجمعة ولا ملخص ولا ملحوظات، تصلح للكنترول أو الإدارة أو مخلص درجات، وطباعتها صفحة A4 عمودية واحدة بكامل الصفحة وبهوامش ضيقة وخط Tahoma 14 دون أي تعديل يدوي. افتحه وراجعه قبل الطباعة أو المشاركة.');
 }catch(_){
 show('bad','تعذّر توليد الكشف المنظم Excel في هذا المتصفح. جرّب متصفحًا حديثًا أو أعد إرفاق الملف.');
 }
