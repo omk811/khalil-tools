@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         أدوات الأستاذ خليل — نور والبوابة
 // @namespace    khalil-tools-noor
-// @version      1.5.0
-// @description  وثيقة التقويم الجديدة: استمارة كل شعبة منفصلة بحسب المادة من كشوفات المواد الموثقة للصفوف 5-8 بتوقيعات المعلم والمعلم الأول/المشرف والإدارة وتصدير Excel بمعادلات حية أو PDF، وتوافق ناقل الدرجات ومنظّم التصدير مع وثيقة تقويم اللغة الإنجليزية 5-8 بأسماء أدواتها المكررة المميزة بسياقها وعظماها دون تخمين، وخطوط تحضير ياسمين العربية (أميري والقاهرة وتجوال والمراعي ونوتو نسخ عربي والتقليدية والمبسطة وسقال مجلة وخط نور الافتراضي) بقائمة منسدلة مدمجة وسطر معاينة حي وأحجام أكبر مضبوطة لكل خط وسلسلة بدائل تنتهي بـTahoma، وهوية تحضير ياسمين الحصرية بثلاثة اتجاهات (ديوان الضاد ونسيم الصباح وبساتين النصوص) بمعاينة الأقسام العشرة ومحاكاة تجريد التنسيق، وناقل الدرجات ومنظّم التصدير بتكامل كامل وإصلاح عدّ مجموع الأداة مرتين (مجموع الحوار والنشاط العملي والاختبار القصير مع المشروع = 100 لا 180) وتوافق المواد الأساسية الست وكشوفات التقويم المستمر الرسمية للعلوم والرياضيات والدراسات الاجتماعية والتربية الإسلامية (أدوات مقسمة أول/ثاني أو (1)/(2) وعمود مجموعها المركب، الحوار، أداة الملاحظة بالتلاوة والحفظ، الأسئلة القصيرة (1)4 و(2)6، الواجب المنزلي 8 درجات، الدرجة النهائية والمستوى، امتحان نهاية الفصل) وتقنية المعلومات للصفين 5-6 و7-8 والفنون التشكيلية والرياضة المدرسية والمهارات الموسيقية بلا امتحان نهائي ومجموعها الكلي 100 من الأدوات (أعمدة «المجموع» متكررة بعد كل أداة، أسئلة قصيرة أربعة أجزاء، وحدتا الأنشطة العملية وعمود الرمز، الاختبار العملي بنصفيه والملاحظة 40، العرض الشفوي 20 والصولفيج الإيقاعي والغنائي والإنشاد والعزف)، بعناوين مركبة أو صفَّي عناوين أو صف عظمى رقمي، وجمع أجزاء الأداة لمجموعها في نور عند الحاجة، وتوقف صريح برسالة واضحة عند أعمدة فرعية مجردة مكررة أو عناوين متطابقة أو مجموع يخالف أجزاءه دون تخمين بالترتيب، وملف Excel المنظّم باقٍ على حالة 1.3.4 بصيغ عناوينها ونطاقات الرياضيات ومرادفات أدواتها عربية وإنجليزية: ملف تصدير نور الخام والمنظّم وExcel العادي في نور والبوابة بتوحيد دلالي للمستمر والنهائي والمجموع وملف Excel منظّم عائد إلى حالة 1.3.4 تمامًا بورقة ملخص في المقدمة وورقة استمارة رئيسية تفصيلية لكل شعبة بخط Calibri 11 وصف متوسط وملحوظة ومعادلات حية وصفحة A4 واحدة بالاتجاه المختار دون أوراق «للبوابة» المستقلة، والناقل يقرأه وملفات الإصدارات الأحدث بأوراق «للبوابة»، ومنظّم التصدير مبسّط لتنظيم ملف التصدير فقط بزرّي «تنظيم وتنزيل Excel/PDF» في شريط ثابت أعلى لوحته، وتحضير ياسمين ومهام نور ومساعد نور (تسليمات ونتائج بإرفاق ملف تصدير نور ببنيتيه المؤكدتين وبطاقات لم يسلّموا لكل شعبة وتعليقات ورسائل، ولوحاتها بشريط عنوان ثابت وتصغير واستعادة وإغلاق من أي موضع تمرير) داخل نور وبوابة وزارة التعليم بزر عائم «أدوات خليل»؛ معالجة محلية وحفظ يدوي وتحديث تلقائي عبر GitHub.
+// @version      1.5.1
+// @description  وثيقة التقويم 1.5.1: اختيار الشعب المطبوعة بمربعات اختيار مع اختيار الكل/إلغاء الكل فلا تُصدَّر إلا المختارة في المعاينة وExcel وPDF مع حفظ الاختيار محليًا، وإضافة أداة تقويم غائبة عن الاستمارة باسم وعظمى من باب الاحتياط تدخل المجاميع بمعادلات حية مع تعديلها وحذفها وحفظها محليًا وتنبيه واضح إن تغيّر مجموع الاستمارة عن 60/100، وطباعة A4 كاملة لكل شعبة مختارة باتجاه تلقائي يناسب الأعمدة وأكبر شعبة وهوامش ضيقة وخط وصفوف صالحة للفحص والتوقيعات داخل الصفحة خصوصًا في Excel، ووثيقة التقويم: استمارة كل شعبة منفصلة بحسب المادة من كشوفات المواد الموثقة للصفوف 5-8 بتوقيعات المعلم والمعلم الأول/المشرف والإدارة وتصدير Excel بمعادلات حية أو PDF، وتوافق ناقل الدرجات ومنظّم التصدير مع وثيقة تقويم اللغة الإنجليزية 5-8 بأسماء أدواتها المكررة المميزة بسياقها وعظماها دون تخمين، وخطوط تحضير ياسمين العربية (أميري والقاهرة وتجوال والمراعي ونوتو نسخ عربي والتقليدية والمبسطة وسقال مجلة وخط نور الافتراضي) بقائمة منسدلة مدمجة وسطر معاينة حي وأحجام أكبر مضبوطة لكل خط وسلسلة بدائل تنتهي بـTahoma، وهوية تحضير ياسمين الحصرية بثلاثة اتجاهات (ديوان الضاد ونسيم الصباح وبساتين النصوص) بمعاينة الأقسام العشرة ومحاكاة تجريد التنسيق، وناقل الدرجات ومنظّم التصدير بتكامل كامل وإصلاح عدّ مجموع الأداة مرتين (مجموع الحوار والنشاط العملي والاختبار القصير مع المشروع = 100 لا 180) وتوافق المواد الأساسية الست وكشوفات التقويم المستمر الرسمية للعلوم والرياضيات والدراسات الاجتماعية والتربية الإسلامية (أدوات مقسمة أول/ثاني أو (1)/(2) وعمود مجموعها المركب، الحوار، أداة الملاحظة بالتلاوة والحفظ، الأسئلة القصيرة (1)4 و(2)6، الواجب المنزلي 8 درجات، الدرجة النهائية والمستوى، امتحان نهاية الفصل) وتقنية المعلومات للصفين 5-6 و7-8 والفنون التشكيلية والرياضة المدرسية والمهارات الموسيقية بلا امتحان نهائي ومجموعها الكلي 100 من الأدوات (أعمدة «المجموع» متكررة بعد كل أداة، أسئلة قصيرة أربعة أجزاء، وحدتا الأنشطة العملية وعمود الرمز، الاختبار العملي بنصفيه والملاحظة 40، العرض الشفوي 20 والصولفيج الإيقاعي والغنائي والإنشاد والعزف)، بعناوين مركبة أو صفَّي عناوين أو صف عظمى رقمي، وجمع أجزاء الأداة لمجموعها في نور عند الحاجة، وتوقف صريح برسالة واضحة عند أعمدة فرعية مجردة مكررة أو عناوين متطابقة أو مجموع يخالف أجزاءه دون تخمين بالترتيب، وملف Excel المنظّم باقٍ على حالة 1.3.4 بصيغ عناوينها ونطاقات الرياضيات ومرادفات أدواتها عربية وإنجليزية: ملف تصدير نور الخام والمنظّم وExcel العادي في نور والبوابة بتوحيد دلالي للمستمر والنهائي والمجموع وملف Excel منظّم عائد إلى حالة 1.3.4 تمامًا بورقة ملخص في المقدمة وورقة استمارة رئيسية تفصيلية لكل شعبة بخط Calibri 11 وصف متوسط وملحوظة ومعادلات حية وصفحة A4 واحدة بالاتجاه المختار دون أوراق «للبوابة» المستقلة، والناقل يقرأه وملفات الإصدارات الأحدث بأوراق «للبوابة»، ومنظّم التصدير مبسّط لتنظيم ملف التصدير فقط بزرّي «تنظيم وتنزيل Excel/PDF» في شريط ثابت أعلى لوحته، وتحضير ياسمين ومهام نور ومساعد نور (تسليمات ونتائج بإرفاق ملف تصدير نور ببنيتيه المؤكدتين وبطاقات لم يسلّموا لكل شعبة وتعليقات ورسائل، ولوحاتها بشريط عنوان ثابت وتصغير واستعادة وإغلاق من أي موضع تمرير) داخل نور وبوابة وزارة التعليم بزر عائم «أدوات خليل»؛ معالجة محلية وحفظ يدوي وتحديث تلقائي عبر GitHub.
 // @author       الأستاذ خليل البلوشي
 // @match        *://lms.moe.gov.om/*
 // @match        *://moe.gov.om/*
@@ -14,7 +14,7 @@
 // ==/UserScript==
 
 /* أدوات الأستاذ خليل للوحي والهاتف (Firefox + Tampermonkey)،
-   الإصدار 1.5.0. يضم الأدوات الست بنواها نفسها المستخدمة في
+   الإصدار 1.5.1. يضم الأدوات الست بنواها نفسها المستخدمة في
    أزرار المفضلة، ولوحاتها بشريط عنوان ثابت أعلى اللوحة فيه
    زرّا تصغير «—» وإغلاق «×» لا يختفيان بالتمرير، والتصغير
    يطوي اللوحة لشريط أسفل الشاشة و«استعادة» تعيدها بحالتها.
@@ -27,7 +27,8 @@
    بالاتجاه المختار، دون أوراق «للبوابة» المستقلة، أو PDF كما هو)
    تحضير ياسمين (هوية حصرية بثلاثة اتجاهات وخطوط عربية
    بقائمة منسدلة مدمجة وسطر معاينة وأحجام أكبر مضبوطة لكل خط)،
-   مهام نور، وثيقة التقويم (استمارة كل شعبة بتوقيعاتها)، مساعد نور (تسليمات المهام
+   مهام نور، وثيقة التقويم (اختيار الشعب المطبوعة، أداة إضافية احتياطية،
+   استمارة كل شعبة مختارة بتوقيعاتها وطباعة A4 كاملة)، مساعد نور (تسليمات المهام
    وبطاقات لم يسلّموا لكل شعبة
    وبنك التعليقات وتحليل النتائج ورسائل نور الجاهزة).
    لا يفتح أي لوحة تلقائيًا؛ يظهر زر عائم «أدوات خليل» داخل نور
@@ -40,7 +41,7 @@
 try{
 (function tabletLauncher(runTransfer,runOrganizer,runYasmin,runTasks,runAssistant,runDocument,embeddedUpdateUrl){
 'use strict';
-var VERSION='1.5.0';
+var VERSION='1.5.1';
 try{console.info('[أدوات الأستاذ خليل] الإصدار '+VERSION+
  ' يعمل على '+location.hostname+
  (window.top!==window.self?' (داخل إطار)':'')+'.');}catch(e){}
@@ -1932,8 +1933,11 @@ return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 (o.filter?'<autoFilter ref="'+o.filter+'"/>':'')+
 (o.merges.length?'<mergeCells count="'+o.merges.length+'">'+
 o.merges.map(m=>'<mergeCell ref="'+m+'"/>').join('')+'</mergeCells>':'')+
-'<printOptions horizontalCentered="1"/>'+
-(o.orientation==='landscape'
+'<printOptions horizontalCentered="1"'+(o.verticalCentered?' verticalCentered="1"':'')+'/>' +
+(o.margins
+?'<pageMargins left="'+o.margins.left+'" right="'+o.margins.right+'" top="'+o.margins.top+
+'" bottom="'+o.margins.bottom+'" header="'+o.margins.header+'" footer="'+o.margins.footer+'"/>'
+:o.orientation==='landscape'
 ?'<pageMargins left="0.25" right="0.25" top="0.35" bottom="0.35" header="0.15" footer="0.15"/>'
 :'<pageMargins left="0.2" right="0.2" top="0.3" bottom="0.3" header="0.12" footer="0.12"/>')+
 '<pageSetup paperSize="9" orientation="'+(o.orientation==='landscape'?'landscape':'portrait')+
@@ -2247,20 +2251,23 @@ metaSize-=2;ctx.font=metaSize+'px '+FONT;
 ctx.fillStyle='#33413e';
 ctx.fillText(page.metaLine,W/2,378,W-180);
 /* الجدول: الأعمدة من اليمين */
-const margin=portrait?90:110,tableW=W-margin*2,top=440;
+const margin=page.print?page.print.margin:(portrait?90:110),tableW=W-margin*2,
+top=page.print?page.print.top:440;
 const totalWeight=page.columns.reduce((a,c)=>a+c.weight,0);
 const colX=[];let xCursor=W-margin;
 for(const col of page.columns){
 const w=tableW*col.weight/totalWeight;
 xCursor-=w;colX.push({x:xCursor,w});
 }
-const headerH=portrait?196:118;
+const headerH=page.print?page.print.headerH:(portrait?196:118);
 const availH=H-top-headerH-(portrait?270:250)-(page.signatures?330:0);
-const rowH=Math.min(portrait?88:84,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
+const rowH=page.print?page.print.rowH:
+Math.min(portrait?88:84,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
 /* خط الأسماء والدرجات كبير للفحص والمراجعة: نحو 13.5 نقطة
 في شعبة 33 طالبًا عموديًا (56 بكسل عند 300dpi)، ويصغّر
 تلقائيًا في الخلية الضيقة أو الشعبة الكبيرة دون اقتطاع */
-const fontSize=Math.max(26,Math.min(portrait?56:52,rowH*(portrait?0.72:0.68)));
+const fontSize=page.print?page.print.fontSize:
+Math.max(26,Math.min(portrait?56:52,rowH*(portrait?0.72:0.68)));
 const drawCell=(ci,y,h,text,opts)=>{
 const{x,w}=colX[ci];
 ctx.fillStyle=opts.fill;ctx.fillRect(x,y,w,h);
@@ -2292,14 +2299,15 @@ const gold=col.gold;
 const parts=col.label.split(' (');
 if(portrait){
 /* عناوين ملفوفة على أسطر بدل تصغيرها أو ضغطها أفقيًا */
-drawCell(ci,top,headerH,'',{fill:gold?GOLD:TEAL2});
+drawCell(ci,top,headerH,'',{fill:col.custom?'#8a6414':gold?GOLD:TEAL2});
 const{x,w}=colX[ci];
 const maxPart=parts.length>1?'('+parts.slice(1).join(' ('):'';
-let hs=42,lines=wrapLines(parts[0],w-30,hs,true);
+let hs=page.print?page.print.headerFont:42,
+lines=wrapLines(page.print?parts[0].replace(/\//g,'/ '):parts[0],w-30,hs,true);
 while((lines.length+(maxPart?1:0)>4||
 lines.some(l=>{ctx.font='bold '+hs+'px '+FONT;
-return ctx.measureText(l).width>w-26;}))&&hs>26){
-hs-=2;lines=wrapLines(parts[0],w-30,hs,true);
+return ctx.measureText(l).width>w-26;}))&&hs>(page.print?30:26)){
+hs-=2;lines=wrapLines(page.print?parts[0].replace(/\//g,'/ '):parts[0],w-30,hs,true);
 }
 const lineH=hs*1.28,totalLines=lines.length+(maxPart?1:0);
 let ly=top+headerH/2-(totalLines-1)*lineH/2;
@@ -2309,27 +2317,39 @@ ctx.direction='rtl';ctx.font='bold '+hs+'px '+FONT;
 ctx.fillText(line,x+w/2,ly,w-20);ly+=lineH;
 }
 if(maxPart){
-ctx.direction='ltr';ctx.font='bold '+Math.max(30,hs-2)+'px '+FONT;
+ctx.direction='ltr';ctx.font='bold '+Math.max(page.print?28:30,hs-2)+'px '+FONT;
 ctx.fillText(maxPart,x+w/2,ly,w-20);
 }
 }else if(parts.length>1){
-drawCell(ci,top,headerH,'',{fill:gold?GOLD:TEAL2});
+drawCell(ci,top,headerH,'',{fill:col.custom?'#8a6414':gold?GOLD:TEAL2});
 const{x,w}=colX[ci];
 ctx.fillStyle='#ffffff';ctx.direction='rtl';ctx.textAlign='center';
-let hs=42;ctx.font='bold '+hs+'px '+FONT;
+let hs=page.print?page.print.headerFont:42;ctx.font='bold '+hs+'px '+FONT;
 while(ctx.measureText(parts[0]).width>w-28&&hs>24){hs-=2;ctx.font='bold '+hs+'px '+FONT;}
+const maxPart='('+parts.slice(1).join(' (');
+if(page.print){
+const lines=wrapLines(parts[0],w-30,hs,true);
+const lineH=hs*1.24,totalLines=lines.length+1;
+let ly=top+headerH/2-(totalLines-1)*lineH/2;
+lines.forEach(line=>{ctx.direction='rtl';ctx.font='bold '+hs+'px '+FONT;
+ctx.fillText(line,x+w/2,ly,w-20);ly+=lineH;});
+ctx.direction='ltr';ctx.font='bold '+Math.max(28,hs-2)+'px '+FONT;
+ctx.fillText(maxPart,x+w/2,ly,w-20);
+}else{
 ctx.fillText(parts[0],x+w/2,top+40,w-24);
 ctx.font='bold 38px '+FONT;ctx.direction='ltr';
-ctx.fillText('('+parts.slice(1).join(' ('),x+w/2,top+88,w-24);
+ctx.fillText(maxPart,x+w/2,top+88,w-24);
+}
 }else{
-drawCell(ci,top,headerH,col.label,{fill:gold?GOLD:TEAL2,color:'#ffffff',bold:true,size:42});
+drawCell(ci,top,headerH,col.label,{fill:col.custom?'#8a6414':gold?GOLD:TEAL2,color:'#ffffff',bold:true,size:page.print?page.print.headerFont:42});
 }
 });
 page.rows.forEach((row,ri)=>{
 const y=top+headerH+ri*rowH,fill=ri%2?ALT:'#ffffff';
 row.forEach((text,ci)=>{
 const col=page.columns[ci];
-drawCell(ci,y,rowH,text,{fill:col.gold?'#e3efec':fill,
+drawCell(ci,y,rowH,text,{fill:col.custom?(ri%2?'#f7e8bc':'#fff7dc'):
+col.gold?'#e3efec':fill,
 align:col.align,bold:!!col.gold,ltr:/^[\d.\s]+$/.test(String(text))});
 });
 });
@@ -2344,27 +2364,28 @@ tableBottom+=rowH;
 }
 /* ملحوظة وتذييل */
 ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle='#5a6b68';
-ctx.font='36px '+FONT;
-const words=page.note.split(' ');let line='',lineY=tableBottom+58;
+ctx.font=(page.print?page.print.noteFont:36)+'px '+FONT;
+const words=page.note.split(' ');let line='',
+lineY=page.print?page.print.noteY:tableBottom+58;
 for(const word of words){
 const trial=line?line+' '+word:word;
 if(ctx.measureText(trial).width>tableW-80&&line){
-ctx.fillText(line,W/2,lineY);line=word;lineY+=50;
+ctx.fillText(line,W/2,lineY);line=word;lineY+=(page.print?page.print.noteFont*1.35:50);
 }else line=trial;
 }
 if(line)ctx.fillText(line,W/2,lineY);
 if(page.signatures){
-const sigY=H-330,sigW=tableW/3;
+const sigY=page.print?page.print.sigY:H-330,sigW=tableW/3;
 ctx.textAlign='center';
 page.signatures.forEach((label,i)=>{
 const cx=W-margin-sigW*(i+0.5);
-ctx.fillStyle='#0b4f4a';ctx.font='bold 42px '+FONT;ctx.direction='rtl';
+ctx.fillStyle='#0b4f4a';ctx.font='bold '+(page.print?page.print.sigFont:42)+'px '+FONT;ctx.direction='rtl';
 ctx.fillText(label+' :',cx,sigY);
 ctx.strokeStyle='#b98a2f';ctx.lineWidth=3;
 ctx.beginPath();ctx.moveTo(cx-sigW/2+50,sigY+120);
 ctx.lineTo(cx+sigW/2-50,sigY+120);ctx.stroke();
 if(i===0&&page.signatureName){
-ctx.fillStyle='#33413e';ctx.font='40px '+FONT;
+ctx.fillStyle='#33413e';ctx.font=(page.print?page.print.sigFont-2:40)+'px '+FONT;
 ctx.fillText(page.signatureName,cx,sigY+70);
 }
 });
@@ -2537,7 +2558,7 @@ const out=new Uint8Array(chunks.reduce((a,c)=>a+c.length,0));
 let p=0;for(const c of chunks){out.set(c,p);p+=c.length;}
 return out;
 }
-/* ---------- وثيقة التقويم (1.5.0) ----------
+/* ---------- وثيقة التقويم (1.5.1) ----------
 استمارة تقويم رسمية لكل شعبة من ملف بيانات الطلاب: فرز بالشعبة،
 أعمدة استمارة المادة المختارة بأجزائها ومجاميعها، معادلات حية،
 صف متوسط، وتوقيعات المعلم والمعلم الأول/المشرف والإدارة أسفل
@@ -2626,31 +2647,221 @@ hasCont:false,source:'xlsx'},records,
 throw err;
 }
 }
-function docSheet(doc,group,orientation){
+function docMetaParts(doc,group){
+const parts=[];
+if(doc.school)parts.push('المدرسة: '+doc.school);
+if(doc.year)parts.push('العام الدراسي: '+doc.year);
+parts.push('عدد الطلبة: '+group.students.length);
+if(doc.teacher)parts.push('المعلم: '+doc.teacher);
+return parts;
+}
+function docCustomNames(doc){
+return (doc.customTools||[]).map(t=>t.name).join('، ');
+}
+function docNote(doc){
+let note='المجاميع والمتوسطات معادلات حية تتحدث مع أي تعديل في الدرجات، '+
+'والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.';
+if(doc.customTools&&doc.customTools.length){
+note+=' تتضمن الاستمارة أداة إضافية أضافها المعلم ('+docCustomNames(doc)+')';
+if(doc.contMax!=null&&doc.expectedCont!=null&&doc.contMax!==doc.expectedCont)
+note+='، فصار مجموع المستمر '+doc.contMax+' بدل '+doc.expectedCont;
+note+='.';
+}
+return note+' وثيقة التقويم — أدوات الأستاذ خليل البلوشي.';
+}
+/* هندسة طباعة وثيقة التقويم (1.5.1): تُحسب عروض الأعمدة وارتفاعات
+الصفوف من مساحة A4 القابلة للطباعة نفسها بهوامش ضيقة مدروسة
+(0.2 بوصة جانبًا و0.28 أعلى وأسفل)، فتملأ الاستمارة الصفحة عند
+مقياس قريب من 100% بدل أن يصغّرها fitToPage كثيرًا أو يقصّ
+عناوينها. الاتجاه التلقائي يقارن العمودي والأفقي بعدد الأعمدة
+وأكبر شعبة مختارة ويختار الأوضح خطًا وصفًا وعناوين. */
+function docPrintLayout(doc,group,orientation){
 const portrait=orientation!=='landscape';
+const cols=doc.columns,ncols=2+cols.length;
+const n=Math.max(1,group.students.length);
+const margins={left:0.2,right:0.2,top:0.28,bottom:0.28,header:0.12,footer:0.12};
+const pageW=portrait?8.27:11.69,pageH=portrait?11.69:8.27;
+const printW=(pageW-margins.left-margins.right)*72;
+const printH=(pageH-margins.top-margins.bottom)*72;
+const targetUnits=(printW/72*96-5*ncols)/7*0.95;
+const indexW=portrait?3.7:4.3;
+const longestName=group.students.reduce((a,s)=>
+Math.max(a,String(s.name||'').length),10);
+let nameW=Math.min(portrait?28:32,
+Math.max(portrait?20.5:23,longestName*(portrait?0.82:0.9)));
+if(cols.length>=14)nameW=Math.min(nameW,portrait?23:27);
+if(cols.length<=7)nameW=Math.min(portrait?32:36,nameW+2);
+const weights=cols.map(c=>{
+let w=c.kind==='cont'||c.kind==='total'?1.28:
+c.kind==='groupTotal'||c.kind==='final'?1.18:
+c.kind==='level'||c.kind==='symbol'?0.9:c.custom?1.12:1;
+if(c.max!=null&&c.max>=40)w*=1.18;
+else if(c.max!=null&&c.max>=20)w*=1.1;
+else if(c.max!=null&&c.max>=10)w*=1.04;
+return w*(1+Math.min(0.22,String(c.label||'').length/160));
+});
+const weightSum=weights.reduce((a,w)=>a+w,0);
+const gradeTarget=Math.max(cols.length*3.8,targetUnits-indexW-nameW);
+let gradeWidths=weights.map(w=>gradeTarget*w/weightSum);
+let total=indexW+nameW+gradeWidths.reduce((a,w)=>a+w,0);
+if(total>targetUnits){
+const shrink=Math.min(total-targetUnits,Math.max(0,nameW-21));
+nameW-=shrink;total-=shrink;
+}
+if(total<targetUnits){nameW+=targetUnits-total;total=targetUnits;}
+gradeWidths[gradeWidths.length-1]+=
+targetUnits-(indexW+nameW+gradeWidths.reduce((a,w)=>a+w,0));
+const round2=v=>Math.round(v*100)/100;
+const widths=[round2(indexW),round2(nameW),...gradeWidths.map(round2)];
+widths[1]=round2(widths[1]+(targetUnits-widths.reduce((a,w)=>a+w,0)));
+const gradeMm=gradeWidths.reduce((a,w)=>a+(w*7+5)/96*25.4,0)/gradeWidths.length;
+let headerFont=portrait?(cols.length>=12?8:9.5):9.5;
+if(gradeMm<10.5)headerFont=8;
+const headerLines=Math.max(2,...cols.map((c,i)=>{
+const label=c.label+(c.max!=null?' ('+c.max+')':'');
+const chars=Math.max(4,Math.floor((widths[2+i]*7+5)/(headerFont*0.58)));
+return Math.ceil(label.length*1.12/chars);
+}));
+const headerH=Math.min(portrait?98:70,
+Math.max(portrait?52:42,headerLines*headerFont*1.3+12));
+const titleH=portrait?27:25,subH=22;
+const metaText=docMetaParts(doc,group).join('   |   ');
+const metaH=(metaText.length>(portrait?140:190)?2:1)*17+3;
+const noteText=docNote(doc);
+const noteLines=Math.max(1,Math.ceil(noteText.length/(portrait?150:220)));
+const noteH=noteLines*12.5+7;
+const sigLabelH=18,sigNameH=22,gapH=7;
+const overhead=titleH+subH+metaH+headerH+noteH+gapH+sigLabelH+sigNameH;
+const rowAvail=(printH*1.02-overhead)/(n+1);
+const rowH=Math.min(21,rowAvail);
+const avgH=rowH+2;
+const spacerH=Math.max(4,printH*1.02-(overhead+n*rowH+avgH));
+const bodyFont=Math.max(8,Math.min(11,Math.round(rowH/1.4*2)/2));
+const score=bodyFont*1.7+headerFont*1.3+Math.min(gradeMm,16)*0.12-
+Math.max(0,headerLines-5)*0.35;
+return{orientation:portrait?'portrait':'landscape',portrait,widths,margins,
+printW,printH,gradeMm,headerLines,score,noteText,
+heights:{title:titleH,sub:subH,meta:metaH,header:headerH,row:rowH,
+avg:avgH,note:noteH,spacer:spacerH,sigLabel:sigLabelH,sigName:sigNameH},
+fonts:{title:portrait?15:16,sub:11.5,meta:9.5,header:headerFont,
+body:bodyFont,note:8.5,sig:Math.max(10,bodyFont)}};
+}
+function docLargestGroup(doc){
+return doc.groups.reduce((a,g)=>g.students.length>a.students.length?g:a,
+doc.groups[0]||{label:'',section:'',students:[]});
+}
+function docResolveOrientation(doc,orientation){
+if(orientation==='portrait'||orientation==='landscape')return orientation;
+const largest=docLargestGroup(doc);
+const p=docPrintLayout(doc,largest,'portrait');
+const l=docPrintLayout(doc,largest,'landscape');
+return l.score>p.score+0.15?'landscape':'portrait';
+}
+function docPrintInfo(doc,orientation){
+const orient=docResolveOrientation(doc,orientation);
+const largest=docLargestGroup(doc);
+const layout=docPrintLayout(doc,largest,orient);
+return{orientation:orient,columns:doc.columns.length+2,
+students:largest.students.length,bodyFont:layout.fonts.body,
+headerFont:layout.fonts.header,rowHeight:layout.heights.row,
+headerHeight:layout.heights.header,gradeMm:layout.gradeMm};
+}
+function docStyles(fonts){
+const font=(size,name,color,bold,italic)=>
+'<font>'+(bold?'<b/>':'')+(italic?'<i/>':'')+'<sz val="'+size+'"/><name val="'+name+
+'"/><color rgb="FF'+color+'"/></font>';
+const fill=color=>'<fill><patternFill patternType="solid"><fgColor rgb="FF'+color+
+'"/><bgColor rgb="FF'+color+'"/></patternFill></fill>';
+const xf=(numFmt,fontId,fillId,borderId,align,extra)=>
+'<xf numFmtId="'+numFmt+'" fontId="'+fontId+'" fillId="'+fillId+'" borderId="'+
+borderId+'" xfId="0"'+(numFmt?' applyNumberFormat="1"':'')+
+(fontId?' applyFont="1"':'')+(fillId?' applyFill="1"':'')+
+(borderId?' applyBorder="1"':'')+' applyAlignment="1"><alignment '+align+
+' vertical="center"'+(extra||'')+'/></xf>';
+const center='horizontal="center"',right='horizontal="right"';
+return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
+'<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'+
+'<numFmts count="2"><numFmt numFmtId="164" formatCode="0.##"/>'+
+'<numFmt numFmtId="165" formatCode="0.00"/></numFmts>'+
+'<fonts count="10">'+
+font(11,'Calibri','1C2B2A')+
+font(fonts.title,'Tahoma','0B4F4A',true)+
+font(fonts.sub,'Tahoma','7A5C14',true)+
+font(fonts.header,'Tahoma','FFFFFF',true)+
+font(fonts.sig,'Tahoma','0B4F4A',true)+
+font(fonts.meta,'Tahoma','33413E')+
+font(fonts.note,'Tahoma','5A6B68',false,true)+
+font(fonts.body,'Tahoma','1C2B2A',true)+
+font(fonts.body,'Tahoma','1C2B2A')+
+font(Math.max(9,fonts.body-0.5),'Tahoma','1C2B2A',true)+
+'</fonts>'+
+'<fills count="12">'+
+'<fill><patternFill patternType="none"/></fill>'+
+'<fill><patternFill patternType="gray125"/></fill>'+
+fill('0B4F4A')+fill('B98A2F')+fill('F4E8CD')+fill('F5F0DF')+
+fill('E3EFEC')+fill('FDF3D8')+fill('FAF6EC')+fill('8A6414')+
+fill('FFF7DC')+fill('F7E8BC')+
+'</fills>'+
+'<borders count="3"><border/><border>'+
+['left','right','top','bottom'].map(s=>'<'+s+' style="thin"><color rgb="FFD8CBA6"/></'+s+'>').join('')+
+'</border><border>'+
+['left','right','top','bottom'].map(s=>'<'+s+' style="thin"><color rgb="FFB98A2F"/></'+s+'>').join('')+
+'</border></borders>'+
+'<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'+
+'<cellXfs count="30">'+
+'<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'+
+xf(0,1,0,0,center,' wrapText="1"')+
+xf(0,2,4,0,center,' wrapText="1"')+
+xf(0,5,8,0,center,' wrapText="1"')+
+xf(0,3,2,2,center,' wrapText="1"')+
+xf(0,3,3,2,center,' wrapText="1"')+
+xf(0,8,0,1,right,' indent="1" wrapText="1"')+
+xf(0,8,5,1,right,' indent="1" wrapText="1"')+
+xf(164,8,0,1,center)+
+xf(164,8,5,1,center)+
+xf(164,7,6,1,center)+
+xf(164,7,6,1,center)+
+xf(164,8,7,1,center)+
+xf(0,9,4,1,center,' wrapText="1"')+
+xf(165,9,4,1,center)+
+xf(0,6,0,0,right,' wrapText="1"')+
+xf(0,8,0,1,center,' wrapText="1"')+
+xf(0,8,5,1,center,' wrapText="1"')+
+xf(0,8,0,1,center)+
+xf(0,8,5,1,center)+
+xf(165,8,0,1,center)+
+xf(165,8,5,1,center)+
+xf(0,9,4,1,center,' wrapText="1"')+
+xf(0,4,6,1,center)+
+xf(0,8,0,1,center,' wrapText="1"')+
+xf(164,9,4,1,center)+
+xf(165,9,4,1,center)+
+xf(0,3,9,2,center,' wrapText="1"')+
+xf(164,8,10,1,center)+
+xf(164,8,11,1,center)+
+'</cellXfs>'+
+'<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>'+
+'</styleSheet>';
+}
+function docSheet(doc,group,orientation){
+const layout=docPrintLayout(doc,group,orientation);
 const cols=doc.columns,ncols=2+cols.length,L=colLetter,lastCol=L(ncols-1);
-const widths=portrait
-?[5,30,...cols.map(c=>c.kind==='level'||c.kind==='symbol'?9:
-cols.length<=7?11:cols.length<=10?9.5:8.2)]
-:[6,32,...cols.map(c=>c.kind==='level'||c.kind==='symbol'?11:
-Math.min(17,Math.max(11,9+c.label.length*0.5)))];
+const widths=layout.widths,H=layout.heights;
 const rows=[],merges=['A1:'+lastCol+'1','A2:'+lastCol+'2','A3:'+lastCol+'3'];
-rows.push(mergedRow(1,portrait?38:32,1,doc.title,ncols));
-rows.push(mergedRow(2,portrait?30:26,2,
+rows.push(mergedRow(1,H.title,1,doc.title,ncols));
+rows.push(mergedRow(2,H.sub,2,
 ['المادة: '+doc.subject,'الصف: '+doc.gradeLabel,
 /^شعبة/.test(group.section)?group.section:'الشعبة: '+group.section,
 'الفصل الدراسي: '+doc.semesterLabel].join('   |   '),ncols));
-const metaParts=[];
-if(doc.school)metaParts.push('المدرسة: '+doc.school);
-if(doc.year)metaParts.push('العام الدراسي: '+doc.year);
-metaParts.push('عدد الطلبة: '+group.students.length);
-if(doc.teacher)metaParts.push('المعلم: '+doc.teacher);
-rows.push(mergedRow(3,portrait?32:24,3,metaParts.join('   |   '),ncols));
+rows.push(mergedRow(3,H.meta,3,docMetaParts(doc,group).join('   |   '),ncols));
 const headers=['م','اسم الطالب',...cols.map(c=>
 c.label+(c.max!=null?' ('+c.max+')':''))];
-rows.push(rowXml(4,portrait?58:40,headers.map((h,c)=>
-cStr(L(c)+'4',cols[c-2]&&(cols[c-2].kind==='cont'||
-cols[c-2].kind==='total'||cols[c-2].kind==='groupTotal')?5:4,h))));
+rows.push(rowXml(4,H.header,headers.map((h,c)=>{
+const col=cols[c-2];
+const style=col&&col.custom?27:
+col&&(col.kind==='cont'||col.kind==='total'||col.kind==='groupTotal')?5:4;
+return cStr(L(c)+'4',style,h);
+})));
 const first=5,last=first+group.students.length-1;
 const colIdx={};
 cols.forEach((c,i)=>{colIdx[c.key]=2+i;});
@@ -2676,12 +2887,13 @@ cells.push(cFormula(ref,10,'IF('+contRef+'="","",'+contRef+'+'+finRef+')'));
 cells.push(cBlank(ref,alt?17:16));
 }else{
 const v=s.vals[c.key];
-cells.push(v==null?cBlank(ref,c.kind==='final'?12:(alt?9:8))
-:cNum(ref,c.kind==='final'?12:(alt?9:8),v));
+const style=c.custom?(alt?29:28):c.kind==='final'?12:(alt?9:8);
+cells.push(v==null?cBlank(ref,style):cNum(ref,style,v));
 }
 });
-const nameLines=portrait?Math.ceil(s.name.length/(widths[1]*1.02)):1;
-rows.push(rowXml(r,portrait?(nameLines>1?31:20):19.5,cells));
+const nameLines=Math.ceil(String(s.name||'').length/Math.max(8,widths[1]*1.18));
+rows.push(rowXml(r,nameLines>1?
+Math.max(H.row,nameLines*layout.fonts.body*1.32+5):H.row,cells));
 });
 const avgRow=last+1;
 const avgCells=[cStr('A'+avgRow,13,'المتوسط'),cBlank('B'+avgRow,13)];
@@ -2692,15 +2904,14 @@ if(c.kind==='level'||c.kind==='symbol'){avgCells.push(cBlank(col+avgRow,13));ret
 avgCells.push(cFormula(col+avgRow,14,
 'IF(COUNT('+col+first+':'+col+last+')=0,"—",AVERAGE('+col+first+':'+col+last+'))'));
 });
-rows.push(rowXml(avgRow,21,avgCells));
+rows.push(rowXml(avgRow,H.avg,avgCells));
 const noteRow=avgRow+1;
 merges.push('A'+noteRow+':'+lastCol+noteRow);
-rows.push(mergedRow(noteRow,portrait?40:28,15,
-'المجاميع والمتوسطات معادلات حية تتحدث مع أي تعديل في الدرجات، '+
-'والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى. '+
-'وثيقة التقويم — أدوات الأستاذ خليل البلوشي.',ncols));
-/* التوقيعات: ثلاثة أقسام أسفل الاستمارة */
-const sigRow=noteRow+2,sigNameRow=sigRow+1;
+rows.push(mergedRow(noteRow,H.note,15,layout.noteText,ncols));
+const spacerRow=noteRow+1;
+rows.push(rowXml(spacerRow,H.spacer,[cBlank('A'+spacerRow,0)]));
+/* التوقيعات: ثلاثة أقسام أسفل الاستمارة، داخل منطقة الطباعة */
+const sigRow=spacerRow+1,sigNameRow=sigRow+1;
 const third=Math.max(1,Math.floor(ncols/3));
 const spans=[[0,third-1],[third,2*third-1],[2*third,ncols-1]];
 const sigLabels=['توقيع المعلم','توقيع المعلم الأول / المشرف','توقيع الإدارة'];
@@ -2711,23 +2922,25 @@ merges.push(L(sp[0])+sigRow+':'+L(sp[1])+sigRow);
 merges.push(L(sp[0])+sigNameRow+':'+L(sp[1])+sigNameRow);
 sigCells.push(cStr(L(sp[0])+sigRow,23,sigLabels[i]+' :'));
 for(let c=sp[0]+1;c<=sp[1];c++)sigCells.push(cBlank(L(c)+sigRow,0));
-sigNameCells.push(cStr(L(sp[0])+sigNameRow,15,
+sigNameCells.push(cStr(L(sp[0])+sigNameRow,24,
 (sigNames[i]?sigNames[i]+'   ':'')+'..............................'));
 for(let c=sp[0]+1;c<=sp[1];c++)sigNameCells.push(cBlank(L(c)+sigNameRow,0));
 });
-rows.push(rowXml(sigRow,24,sigCells));
-rows.push(rowXml(sigNameRow,24,sigNameCells));
+rows.push(rowXml(sigRow,H.sigLabel,sigCells));
+rows.push(rowXml(sigNameRow,H.sigName,sigNameCells));
 return{xml:sheetXml({widths,rows,merges,freeze:4,lastRow:sigNameRow,
-tabColor:'0B4F4A',orientation,footerLabel:group.label,
-filter:'A4:'+lastCol+last}),printTitles:'$1:$4'};
+tabColor:'0B4F4A',orientation:layout.orientation,margins:layout.margins,
+footerLabel:group.label,filter:'A4:'+lastCol+last}),
+printTitles:'$1:$4',printArea:'$A$1:$'+lastCol+'$'+sigNameRow,layout};
 }
 function buildDocWorkbook(doc,orientation){
-const orient=orientation==='landscape'?'landscape':'portrait';
+const orient=docResolveOrientation(doc,orientation);
 const used=new Set();
 const sheets=doc.groups.map(group=>{
 const name=sheetNameFor(group,used);
 return{name,...docSheet(doc,group,orient)};
 });
+const baseLayout=docPrintLayout(doc,docLargestGroup(doc),orient);
 const nowIso=new Date().toISOString().replace(/\.\d+Z$/,'Z');
 const contentTypes='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'+
@@ -2741,7 +2954,7 @@ sheets.map((s,i)=>'<Override PartName="/xl/worksheets/sheet'+(i+1)+'.xml" Conten
 const rootRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+
 '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>'+
-'<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>'+
+'<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>'+
 '</Relationships>';
 const workbook='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '+
@@ -2750,7 +2963,9 @@ const workbook='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<sheets>'+sheets.map((s,i)=>'<sheet name="'+esc(s.name)+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets>'+
 '<definedNames>'+sheets.map((s,i)=>
 '<definedName name="_xlnm.Print_Titles" localSheetId="'+i+'">'+
-esc(quoteSheet(s.name)+'!'+s.printTitles)+'</definedName>').join('')+'</definedNames>'+
+esc(quoteSheet(s.name)+'!'+s.printTitles)+'</definedName>'+
+'<definedName name="_xlnm.Print_Area" localSheetId="'+i+'">'+
+esc(quoteSheet(s.name)+'!'+s.printArea)+'</definedName>').join('')+'</definedNames>'+
 '<calcPr calcId="191029" fullCalcOnLoad="1"/></workbook>';
 const wbRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+
@@ -2771,21 +2986,27 @@ return zipStore([
 {name:'docProps/core.xml',data:core},
 {name:'xl/workbook.xml',data:workbook},
 {name:'xl/_rels/workbook.xml.rels',data:wbRels},
-{name:'xl/styles.xml',data:STYLES},
+{name:'xl/styles.xml',data:docStyles(baseLayout.fonts)},
 ...sheets.map((s,i)=>({name:'xl/worksheets/sheet'+(i+1)+'.xml',data:s.xml}))
 ]);
 }
 async function buildDocPdf(doc,orientation){
-const orient=orientation==='landscape'?'landscape':'portrait';
+const orient=docResolveOrientation(doc,orientation);
 const portrait=orient==='portrait';
+const baseLayout=docPrintLayout(doc,docLargestGroup(doc),orient);
 const pages=doc.groups.map(group=>{
 const columns=[
-{label:'م',weight:0.55},
-{label:'اسم الطالب',weight:portrait?3.4:3.0,align:'right'},
+{label:'م',weight:0.48},
+{label:'اسم الطالب',align:'right',
+weight:portrait?Math.max(3.8,Math.min(5,5.6-doc.columns.length*0.07)):
+Math.max(3.2,Math.min(4,4.4-doc.columns.length*0.05))},
 ...doc.columns.map(c=>({label:c.label+(c.max!=null?' ('+c.max+')':''),
-weight:c.kind==='level'||c.kind==='symbol'?0.9:
-portrait?0.92:1.15,
-gold:c.kind==='cont'||c.kind==='total'||c.kind==='groupTotal'}))];
+weight:(c.kind==='cont'||c.kind==='total'?1.2:
+c.kind==='groupTotal'||c.kind==='final'?1.12:
+c.kind==='level'||c.kind==='symbol'?0.85:c.custom?1.08:1)*
+(1+Math.min(0.18,String(c.label||'').length/180)),
+gold:c.kind==='cont'||c.kind==='total'||c.kind==='groupTotal',
+custom:!!c.custom}))];
 const rows=group.students.map((s,i)=>{
 const vals={};
 doc.columns.forEach(c=>{
@@ -2807,28 +3028,41 @@ const avgOf=ci=>{
 const nums=rows.map(r=>r[ci]).filter(v=>v!=='').map(Number);
 return nums.length?(nums.reduce((a,v)=>a+v,0)/nums.length).toFixed(2):'—';
 };
-const avgRow=['المتوسط','',...doc.columns.map((c,i)=>
+const avgRow=['','المتوسط',...doc.columns.map((c,i)=>
 c.kind==='level'||c.kind==='symbol'?'':avgOf(2+i))];
-const metaParts=[];
-if(doc.school)metaParts.push('المدرسة: '+doc.school);
-if(doc.year)metaParts.push('العام الدراسي: '+doc.year);
-metaParts.push('عدد الطلبة: '+group.students.length);
-if(doc.teacher)metaParts.push('المعلم: '+doc.teacher);
+let note='المجاميع والمتوسطات محسوبة من الدرجات المرصودة، والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.';
+if(doc.customTools&&doc.customTools.length){
+note+=' تتضمن الاستمارة أداة إضافية أضافها المعلم ('+docCustomNames(doc)+')';
+if(doc.contMax!=null&&doc.expectedCont!=null&&doc.contMax!==doc.expectedCont)
+note+='، فصار مجموع المستمر '+doc.contMax+' بدل '+doc.expectedCont;
+note+='.';
+}
+const W=portrait?2480:3508,H=portrait?3508:2480;
+const margin=portrait?72:84,top=portrait?430:410;
+const headerH=Math.round(baseLayout.heights.header*300/72);
+const headerFont=Math.round(baseLayout.fonts.header*300/72);
+const sigY=H-(portrait?300:270);
+const noteLines=Math.max(1,Math.ceil(note.length/(portrait?118:168)));
+const noteY=sigY-(noteLines>1?118:72);
+const rowH=Math.min(portrait?96:88,
+(noteY-30-top-headerH)/Math.max(1,rows.length+1));
+const fontSize=Math.max(30,Math.min(baseLayout.fonts.body*300/72,rowH*0.72));
 return{
 title:doc.title,
 subtitle:['المادة: '+doc.subject,'الصف: '+doc.gradeLabel,
 /^شعبة/.test(group.section)?group.section:'الشعبة: '+group.section,
 'الفصل الدراسي: '+doc.semesterLabel].join('   |   '),
-metaLine:metaParts.join('   |   '),
-columns,rows,avgRow,
-note:'المجاميع والمتوسطات محسوبة من الدرجات المرصودة، والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.',
+metaLine:docMetaParts(doc,group).join('   |   '),
+columns,rows,avgRow,note,
 signatures:['توقيع المعلم','توقيع المعلم الأول / المشرف','توقيع الإدارة'],
 signatureName:doc.teacher||'',
-footerLabel:group.label};
+footerLabel:group.label,
+print:{margin,top,headerH,rowH,fontSize,headerFont,
+noteFont:34,noteY,sigY,sigFont:42}};
 });
 return pdfFromPages(pages,orient);
 }
-return{parseExport,parsePdfExport,buildWorkbook,buildPdf,parseStudentFile,buildDocWorkbook,buildDocPdf};
+return{parseExport,parsePdfExport,buildWorkbook,buildPdf,parseStudentFile,buildDocWorkbook,buildDocPdf,docPrintInfo,docResolveOrientation};
 }
 var Org=orgCore();
 function khalilSettings(){
@@ -4385,8 +4619,11 @@ return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 (o.filter?'<autoFilter ref="'+o.filter+'"/>':'')+
 (o.merges.length?'<mergeCells count="'+o.merges.length+'">'+
 o.merges.map(m=>'<mergeCell ref="'+m+'"/>').join('')+'</mergeCells>':'')+
-'<printOptions horizontalCentered="1"/>'+
-(o.orientation==='landscape'
+'<printOptions horizontalCentered="1"'+(o.verticalCentered?' verticalCentered="1"':'')+'/>' +
+(o.margins
+?'<pageMargins left="'+o.margins.left+'" right="'+o.margins.right+'" top="'+o.margins.top+
+'" bottom="'+o.margins.bottom+'" header="'+o.margins.header+'" footer="'+o.margins.footer+'"/>'
+:o.orientation==='landscape'
 ?'<pageMargins left="0.25" right="0.25" top="0.35" bottom="0.35" header="0.15" footer="0.15"/>'
 :'<pageMargins left="0.2" right="0.2" top="0.3" bottom="0.3" header="0.12" footer="0.12"/>')+
 '<pageSetup paperSize="9" orientation="'+(o.orientation==='landscape'?'landscape':'portrait')+
@@ -4700,20 +4937,23 @@ metaSize-=2;ctx.font=metaSize+'px '+FONT;
 ctx.fillStyle='#33413e';
 ctx.fillText(page.metaLine,W/2,378,W-180);
 /* الجدول: الأعمدة من اليمين */
-const margin=portrait?90:110,tableW=W-margin*2,top=440;
+const margin=page.print?page.print.margin:(portrait?90:110),tableW=W-margin*2,
+top=page.print?page.print.top:440;
 const totalWeight=page.columns.reduce((a,c)=>a+c.weight,0);
 const colX=[];let xCursor=W-margin;
 for(const col of page.columns){
 const w=tableW*col.weight/totalWeight;
 xCursor-=w;colX.push({x:xCursor,w});
 }
-const headerH=portrait?196:118;
+const headerH=page.print?page.print.headerH:(portrait?196:118);
 const availH=H-top-headerH-(portrait?270:250)-(page.signatures?330:0);
-const rowH=Math.min(portrait?88:84,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
+const rowH=page.print?page.print.rowH:
+Math.min(portrait?88:84,availH/Math.max(1,page.rows.length+(page.avgRow?1:0)));
 /* خط الأسماء والدرجات كبير للفحص والمراجعة: نحو 13.5 نقطة
 في شعبة 33 طالبًا عموديًا (56 بكسل عند 300dpi)، ويصغّر
 تلقائيًا في الخلية الضيقة أو الشعبة الكبيرة دون اقتطاع */
-const fontSize=Math.max(26,Math.min(portrait?56:52,rowH*(portrait?0.72:0.68)));
+const fontSize=page.print?page.print.fontSize:
+Math.max(26,Math.min(portrait?56:52,rowH*(portrait?0.72:0.68)));
 const drawCell=(ci,y,h,text,opts)=>{
 const{x,w}=colX[ci];
 ctx.fillStyle=opts.fill;ctx.fillRect(x,y,w,h);
@@ -4745,14 +4985,15 @@ const gold=col.gold;
 const parts=col.label.split(' (');
 if(portrait){
 /* عناوين ملفوفة على أسطر بدل تصغيرها أو ضغطها أفقيًا */
-drawCell(ci,top,headerH,'',{fill:gold?GOLD:TEAL2});
+drawCell(ci,top,headerH,'',{fill:col.custom?'#8a6414':gold?GOLD:TEAL2});
 const{x,w}=colX[ci];
 const maxPart=parts.length>1?'('+parts.slice(1).join(' ('):'';
-let hs=42,lines=wrapLines(parts[0],w-30,hs,true);
+let hs=page.print?page.print.headerFont:42,
+lines=wrapLines(page.print?parts[0].replace(/\//g,'/ '):parts[0],w-30,hs,true);
 while((lines.length+(maxPart?1:0)>4||
 lines.some(l=>{ctx.font='bold '+hs+'px '+FONT;
-return ctx.measureText(l).width>w-26;}))&&hs>26){
-hs-=2;lines=wrapLines(parts[0],w-30,hs,true);
+return ctx.measureText(l).width>w-26;}))&&hs>(page.print?30:26)){
+hs-=2;lines=wrapLines(page.print?parts[0].replace(/\//g,'/ '):parts[0],w-30,hs,true);
 }
 const lineH=hs*1.28,totalLines=lines.length+(maxPart?1:0);
 let ly=top+headerH/2-(totalLines-1)*lineH/2;
@@ -4762,27 +5003,39 @@ ctx.direction='rtl';ctx.font='bold '+hs+'px '+FONT;
 ctx.fillText(line,x+w/2,ly,w-20);ly+=lineH;
 }
 if(maxPart){
-ctx.direction='ltr';ctx.font='bold '+Math.max(30,hs-2)+'px '+FONT;
+ctx.direction='ltr';ctx.font='bold '+Math.max(page.print?28:30,hs-2)+'px '+FONT;
 ctx.fillText(maxPart,x+w/2,ly,w-20);
 }
 }else if(parts.length>1){
-drawCell(ci,top,headerH,'',{fill:gold?GOLD:TEAL2});
+drawCell(ci,top,headerH,'',{fill:col.custom?'#8a6414':gold?GOLD:TEAL2});
 const{x,w}=colX[ci];
 ctx.fillStyle='#ffffff';ctx.direction='rtl';ctx.textAlign='center';
-let hs=42;ctx.font='bold '+hs+'px '+FONT;
+let hs=page.print?page.print.headerFont:42;ctx.font='bold '+hs+'px '+FONT;
 while(ctx.measureText(parts[0]).width>w-28&&hs>24){hs-=2;ctx.font='bold '+hs+'px '+FONT;}
+const maxPart='('+parts.slice(1).join(' (');
+if(page.print){
+const lines=wrapLines(parts[0],w-30,hs,true);
+const lineH=hs*1.24,totalLines=lines.length+1;
+let ly=top+headerH/2-(totalLines-1)*lineH/2;
+lines.forEach(line=>{ctx.direction='rtl';ctx.font='bold '+hs+'px '+FONT;
+ctx.fillText(line,x+w/2,ly,w-20);ly+=lineH;});
+ctx.direction='ltr';ctx.font='bold '+Math.max(28,hs-2)+'px '+FONT;
+ctx.fillText(maxPart,x+w/2,ly,w-20);
+}else{
 ctx.fillText(parts[0],x+w/2,top+40,w-24);
 ctx.font='bold 38px '+FONT;ctx.direction='ltr';
-ctx.fillText('('+parts.slice(1).join(' ('),x+w/2,top+88,w-24);
+ctx.fillText(maxPart,x+w/2,top+88,w-24);
+}
 }else{
-drawCell(ci,top,headerH,col.label,{fill:gold?GOLD:TEAL2,color:'#ffffff',bold:true,size:42});
+drawCell(ci,top,headerH,col.label,{fill:col.custom?'#8a6414':gold?GOLD:TEAL2,color:'#ffffff',bold:true,size:page.print?page.print.headerFont:42});
 }
 });
 page.rows.forEach((row,ri)=>{
 const y=top+headerH+ri*rowH,fill=ri%2?ALT:'#ffffff';
 row.forEach((text,ci)=>{
 const col=page.columns[ci];
-drawCell(ci,y,rowH,text,{fill:col.gold?'#e3efec':fill,
+drawCell(ci,y,rowH,text,{fill:col.custom?(ri%2?'#f7e8bc':'#fff7dc'):
+col.gold?'#e3efec':fill,
 align:col.align,bold:!!col.gold,ltr:/^[\d.\s]+$/.test(String(text))});
 });
 });
@@ -4797,27 +5050,28 @@ tableBottom+=rowH;
 }
 /* ملحوظة وتذييل */
 ctx.direction='rtl';ctx.textAlign='center';ctx.fillStyle='#5a6b68';
-ctx.font='36px '+FONT;
-const words=page.note.split(' ');let line='',lineY=tableBottom+58;
+ctx.font=(page.print?page.print.noteFont:36)+'px '+FONT;
+const words=page.note.split(' ');let line='',
+lineY=page.print?page.print.noteY:tableBottom+58;
 for(const word of words){
 const trial=line?line+' '+word:word;
 if(ctx.measureText(trial).width>tableW-80&&line){
-ctx.fillText(line,W/2,lineY);line=word;lineY+=50;
+ctx.fillText(line,W/2,lineY);line=word;lineY+=(page.print?page.print.noteFont*1.35:50);
 }else line=trial;
 }
 if(line)ctx.fillText(line,W/2,lineY);
 if(page.signatures){
-const sigY=H-330,sigW=tableW/3;
+const sigY=page.print?page.print.sigY:H-330,sigW=tableW/3;
 ctx.textAlign='center';
 page.signatures.forEach((label,i)=>{
 const cx=W-margin-sigW*(i+0.5);
-ctx.fillStyle='#0b4f4a';ctx.font='bold 42px '+FONT;ctx.direction='rtl';
+ctx.fillStyle='#0b4f4a';ctx.font='bold '+(page.print?page.print.sigFont:42)+'px '+FONT;ctx.direction='rtl';
 ctx.fillText(label+' :',cx,sigY);
 ctx.strokeStyle='#b98a2f';ctx.lineWidth=3;
 ctx.beginPath();ctx.moveTo(cx-sigW/2+50,sigY+120);
 ctx.lineTo(cx+sigW/2-50,sigY+120);ctx.stroke();
 if(i===0&&page.signatureName){
-ctx.fillStyle='#33413e';ctx.font='40px '+FONT;
+ctx.fillStyle='#33413e';ctx.font=(page.print?page.print.sigFont-2:40)+'px '+FONT;
 ctx.fillText(page.signatureName,cx,sigY+70);
 }
 });
@@ -4990,7 +5244,7 @@ const out=new Uint8Array(chunks.reduce((a,c)=>a+c.length,0));
 let p=0;for(const c of chunks){out.set(c,p);p+=c.length;}
 return out;
 }
-/* ---------- وثيقة التقويم (1.5.0) ----------
+/* ---------- وثيقة التقويم (1.5.1) ----------
 استمارة تقويم رسمية لكل شعبة من ملف بيانات الطلاب: فرز بالشعبة،
 أعمدة استمارة المادة المختارة بأجزائها ومجاميعها، معادلات حية،
 صف متوسط، وتوقيعات المعلم والمعلم الأول/المشرف والإدارة أسفل
@@ -5079,31 +5333,221 @@ hasCont:false,source:'xlsx'},records,
 throw err;
 }
 }
-function docSheet(doc,group,orientation){
+function docMetaParts(doc,group){
+const parts=[];
+if(doc.school)parts.push('المدرسة: '+doc.school);
+if(doc.year)parts.push('العام الدراسي: '+doc.year);
+parts.push('عدد الطلبة: '+group.students.length);
+if(doc.teacher)parts.push('المعلم: '+doc.teacher);
+return parts;
+}
+function docCustomNames(doc){
+return (doc.customTools||[]).map(t=>t.name).join('، ');
+}
+function docNote(doc){
+let note='المجاميع والمتوسطات معادلات حية تتحدث مع أي تعديل في الدرجات، '+
+'والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.';
+if(doc.customTools&&doc.customTools.length){
+note+=' تتضمن الاستمارة أداة إضافية أضافها المعلم ('+docCustomNames(doc)+')';
+if(doc.contMax!=null&&doc.expectedCont!=null&&doc.contMax!==doc.expectedCont)
+note+='، فصار مجموع المستمر '+doc.contMax+' بدل '+doc.expectedCont;
+note+='.';
+}
+return note+' وثيقة التقويم — أدوات الأستاذ خليل البلوشي.';
+}
+/* هندسة طباعة وثيقة التقويم (1.5.1): تُحسب عروض الأعمدة وارتفاعات
+الصفوف من مساحة A4 القابلة للطباعة نفسها بهوامش ضيقة مدروسة
+(0.2 بوصة جانبًا و0.28 أعلى وأسفل)، فتملأ الاستمارة الصفحة عند
+مقياس قريب من 100% بدل أن يصغّرها fitToPage كثيرًا أو يقصّ
+عناوينها. الاتجاه التلقائي يقارن العمودي والأفقي بعدد الأعمدة
+وأكبر شعبة مختارة ويختار الأوضح خطًا وصفًا وعناوين. */
+function docPrintLayout(doc,group,orientation){
 const portrait=orientation!=='landscape';
+const cols=doc.columns,ncols=2+cols.length;
+const n=Math.max(1,group.students.length);
+const margins={left:0.2,right:0.2,top:0.28,bottom:0.28,header:0.12,footer:0.12};
+const pageW=portrait?8.27:11.69,pageH=portrait?11.69:8.27;
+const printW=(pageW-margins.left-margins.right)*72;
+const printH=(pageH-margins.top-margins.bottom)*72;
+const targetUnits=(printW/72*96-5*ncols)/7*0.95;
+const indexW=portrait?3.7:4.3;
+const longestName=group.students.reduce((a,s)=>
+Math.max(a,String(s.name||'').length),10);
+let nameW=Math.min(portrait?28:32,
+Math.max(portrait?20.5:23,longestName*(portrait?0.82:0.9)));
+if(cols.length>=14)nameW=Math.min(nameW,portrait?23:27);
+if(cols.length<=7)nameW=Math.min(portrait?32:36,nameW+2);
+const weights=cols.map(c=>{
+let w=c.kind==='cont'||c.kind==='total'?1.28:
+c.kind==='groupTotal'||c.kind==='final'?1.18:
+c.kind==='level'||c.kind==='symbol'?0.9:c.custom?1.12:1;
+if(c.max!=null&&c.max>=40)w*=1.18;
+else if(c.max!=null&&c.max>=20)w*=1.1;
+else if(c.max!=null&&c.max>=10)w*=1.04;
+return w*(1+Math.min(0.22,String(c.label||'').length/160));
+});
+const weightSum=weights.reduce((a,w)=>a+w,0);
+const gradeTarget=Math.max(cols.length*3.8,targetUnits-indexW-nameW);
+let gradeWidths=weights.map(w=>gradeTarget*w/weightSum);
+let total=indexW+nameW+gradeWidths.reduce((a,w)=>a+w,0);
+if(total>targetUnits){
+const shrink=Math.min(total-targetUnits,Math.max(0,nameW-21));
+nameW-=shrink;total-=shrink;
+}
+if(total<targetUnits){nameW+=targetUnits-total;total=targetUnits;}
+gradeWidths[gradeWidths.length-1]+=
+targetUnits-(indexW+nameW+gradeWidths.reduce((a,w)=>a+w,0));
+const round2=v=>Math.round(v*100)/100;
+const widths=[round2(indexW),round2(nameW),...gradeWidths.map(round2)];
+widths[1]=round2(widths[1]+(targetUnits-widths.reduce((a,w)=>a+w,0)));
+const gradeMm=gradeWidths.reduce((a,w)=>a+(w*7+5)/96*25.4,0)/gradeWidths.length;
+let headerFont=portrait?(cols.length>=12?8:9.5):9.5;
+if(gradeMm<10.5)headerFont=8;
+const headerLines=Math.max(2,...cols.map((c,i)=>{
+const label=c.label+(c.max!=null?' ('+c.max+')':'');
+const chars=Math.max(4,Math.floor((widths[2+i]*7+5)/(headerFont*0.58)));
+return Math.ceil(label.length*1.12/chars);
+}));
+const headerH=Math.min(portrait?98:70,
+Math.max(portrait?52:42,headerLines*headerFont*1.3+12));
+const titleH=portrait?27:25,subH=22;
+const metaText=docMetaParts(doc,group).join('   |   ');
+const metaH=(metaText.length>(portrait?140:190)?2:1)*17+3;
+const noteText=docNote(doc);
+const noteLines=Math.max(1,Math.ceil(noteText.length/(portrait?150:220)));
+const noteH=noteLines*12.5+7;
+const sigLabelH=18,sigNameH=22,gapH=7;
+const overhead=titleH+subH+metaH+headerH+noteH+gapH+sigLabelH+sigNameH;
+const rowAvail=(printH*1.02-overhead)/(n+1);
+const rowH=Math.min(21,rowAvail);
+const avgH=rowH+2;
+const spacerH=Math.max(4,printH*1.02-(overhead+n*rowH+avgH));
+const bodyFont=Math.max(8,Math.min(11,Math.round(rowH/1.4*2)/2));
+const score=bodyFont*1.7+headerFont*1.3+Math.min(gradeMm,16)*0.12-
+Math.max(0,headerLines-5)*0.35;
+return{orientation:portrait?'portrait':'landscape',portrait,widths,margins,
+printW,printH,gradeMm,headerLines,score,noteText,
+heights:{title:titleH,sub:subH,meta:metaH,header:headerH,row:rowH,
+avg:avgH,note:noteH,spacer:spacerH,sigLabel:sigLabelH,sigName:sigNameH},
+fonts:{title:portrait?15:16,sub:11.5,meta:9.5,header:headerFont,
+body:bodyFont,note:8.5,sig:Math.max(10,bodyFont)}};
+}
+function docLargestGroup(doc){
+return doc.groups.reduce((a,g)=>g.students.length>a.students.length?g:a,
+doc.groups[0]||{label:'',section:'',students:[]});
+}
+function docResolveOrientation(doc,orientation){
+if(orientation==='portrait'||orientation==='landscape')return orientation;
+const largest=docLargestGroup(doc);
+const p=docPrintLayout(doc,largest,'portrait');
+const l=docPrintLayout(doc,largest,'landscape');
+return l.score>p.score+0.15?'landscape':'portrait';
+}
+function docPrintInfo(doc,orientation){
+const orient=docResolveOrientation(doc,orientation);
+const largest=docLargestGroup(doc);
+const layout=docPrintLayout(doc,largest,orient);
+return{orientation:orient,columns:doc.columns.length+2,
+students:largest.students.length,bodyFont:layout.fonts.body,
+headerFont:layout.fonts.header,rowHeight:layout.heights.row,
+headerHeight:layout.heights.header,gradeMm:layout.gradeMm};
+}
+function docStyles(fonts){
+const font=(size,name,color,bold,italic)=>
+'<font>'+(bold?'<b/>':'')+(italic?'<i/>':'')+'<sz val="'+size+'"/><name val="'+name+
+'"/><color rgb="FF'+color+'"/></font>';
+const fill=color=>'<fill><patternFill patternType="solid"><fgColor rgb="FF'+color+
+'"/><bgColor rgb="FF'+color+'"/></patternFill></fill>';
+const xf=(numFmt,fontId,fillId,borderId,align,extra)=>
+'<xf numFmtId="'+numFmt+'" fontId="'+fontId+'" fillId="'+fillId+'" borderId="'+
+borderId+'" xfId="0"'+(numFmt?' applyNumberFormat="1"':'')+
+(fontId?' applyFont="1"':'')+(fillId?' applyFill="1"':'')+
+(borderId?' applyBorder="1"':'')+' applyAlignment="1"><alignment '+align+
+' vertical="center"'+(extra||'')+'/></xf>';
+const center='horizontal="center"',right='horizontal="right"';
+return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
+'<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'+
+'<numFmts count="2"><numFmt numFmtId="164" formatCode="0.##"/>'+
+'<numFmt numFmtId="165" formatCode="0.00"/></numFmts>'+
+'<fonts count="10">'+
+font(11,'Calibri','1C2B2A')+
+font(fonts.title,'Tahoma','0B4F4A',true)+
+font(fonts.sub,'Tahoma','7A5C14',true)+
+font(fonts.header,'Tahoma','FFFFFF',true)+
+font(fonts.sig,'Tahoma','0B4F4A',true)+
+font(fonts.meta,'Tahoma','33413E')+
+font(fonts.note,'Tahoma','5A6B68',false,true)+
+font(fonts.body,'Tahoma','1C2B2A',true)+
+font(fonts.body,'Tahoma','1C2B2A')+
+font(Math.max(9,fonts.body-0.5),'Tahoma','1C2B2A',true)+
+'</fonts>'+
+'<fills count="12">'+
+'<fill><patternFill patternType="none"/></fill>'+
+'<fill><patternFill patternType="gray125"/></fill>'+
+fill('0B4F4A')+fill('B98A2F')+fill('F4E8CD')+fill('F5F0DF')+
+fill('E3EFEC')+fill('FDF3D8')+fill('FAF6EC')+fill('8A6414')+
+fill('FFF7DC')+fill('F7E8BC')+
+'</fills>'+
+'<borders count="3"><border/><border>'+
+['left','right','top','bottom'].map(s=>'<'+s+' style="thin"><color rgb="FFD8CBA6"/></'+s+'>').join('')+
+'</border><border>'+
+['left','right','top','bottom'].map(s=>'<'+s+' style="thin"><color rgb="FFB98A2F"/></'+s+'>').join('')+
+'</border></borders>'+
+'<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'+
+'<cellXfs count="30">'+
+'<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'+
+xf(0,1,0,0,center,' wrapText="1"')+
+xf(0,2,4,0,center,' wrapText="1"')+
+xf(0,5,8,0,center,' wrapText="1"')+
+xf(0,3,2,2,center,' wrapText="1"')+
+xf(0,3,3,2,center,' wrapText="1"')+
+xf(0,8,0,1,right,' indent="1" wrapText="1"')+
+xf(0,8,5,1,right,' indent="1" wrapText="1"')+
+xf(164,8,0,1,center)+
+xf(164,8,5,1,center)+
+xf(164,7,6,1,center)+
+xf(164,7,6,1,center)+
+xf(164,8,7,1,center)+
+xf(0,9,4,1,center,' wrapText="1"')+
+xf(165,9,4,1,center)+
+xf(0,6,0,0,right,' wrapText="1"')+
+xf(0,8,0,1,center,' wrapText="1"')+
+xf(0,8,5,1,center,' wrapText="1"')+
+xf(0,8,0,1,center)+
+xf(0,8,5,1,center)+
+xf(165,8,0,1,center)+
+xf(165,8,5,1,center)+
+xf(0,9,4,1,center,' wrapText="1"')+
+xf(0,4,6,1,center)+
+xf(0,8,0,1,center,' wrapText="1"')+
+xf(164,9,4,1,center)+
+xf(165,9,4,1,center)+
+xf(0,3,9,2,center,' wrapText="1"')+
+xf(164,8,10,1,center)+
+xf(164,8,11,1,center)+
+'</cellXfs>'+
+'<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>'+
+'</styleSheet>';
+}
+function docSheet(doc,group,orientation){
+const layout=docPrintLayout(doc,group,orientation);
 const cols=doc.columns,ncols=2+cols.length,L=colLetter,lastCol=L(ncols-1);
-const widths=portrait
-?[5,30,...cols.map(c=>c.kind==='level'||c.kind==='symbol'?9:
-cols.length<=7?11:cols.length<=10?9.5:8.2)]
-:[6,32,...cols.map(c=>c.kind==='level'||c.kind==='symbol'?11:
-Math.min(17,Math.max(11,9+c.label.length*0.5)))];
+const widths=layout.widths,H=layout.heights;
 const rows=[],merges=['A1:'+lastCol+'1','A2:'+lastCol+'2','A3:'+lastCol+'3'];
-rows.push(mergedRow(1,portrait?38:32,1,doc.title,ncols));
-rows.push(mergedRow(2,portrait?30:26,2,
+rows.push(mergedRow(1,H.title,1,doc.title,ncols));
+rows.push(mergedRow(2,H.sub,2,
 ['المادة: '+doc.subject,'الصف: '+doc.gradeLabel,
 /^شعبة/.test(group.section)?group.section:'الشعبة: '+group.section,
 'الفصل الدراسي: '+doc.semesterLabel].join('   |   '),ncols));
-const metaParts=[];
-if(doc.school)metaParts.push('المدرسة: '+doc.school);
-if(doc.year)metaParts.push('العام الدراسي: '+doc.year);
-metaParts.push('عدد الطلبة: '+group.students.length);
-if(doc.teacher)metaParts.push('المعلم: '+doc.teacher);
-rows.push(mergedRow(3,portrait?32:24,3,metaParts.join('   |   '),ncols));
+rows.push(mergedRow(3,H.meta,3,docMetaParts(doc,group).join('   |   '),ncols));
 const headers=['م','اسم الطالب',...cols.map(c=>
 c.label+(c.max!=null?' ('+c.max+')':''))];
-rows.push(rowXml(4,portrait?58:40,headers.map((h,c)=>
-cStr(L(c)+'4',cols[c-2]&&(cols[c-2].kind==='cont'||
-cols[c-2].kind==='total'||cols[c-2].kind==='groupTotal')?5:4,h))));
+rows.push(rowXml(4,H.header,headers.map((h,c)=>{
+const col=cols[c-2];
+const style=col&&col.custom?27:
+col&&(col.kind==='cont'||col.kind==='total'||col.kind==='groupTotal')?5:4;
+return cStr(L(c)+'4',style,h);
+})));
 const first=5,last=first+group.students.length-1;
 const colIdx={};
 cols.forEach((c,i)=>{colIdx[c.key]=2+i;});
@@ -5129,12 +5573,13 @@ cells.push(cFormula(ref,10,'IF('+contRef+'="","",'+contRef+'+'+finRef+')'));
 cells.push(cBlank(ref,alt?17:16));
 }else{
 const v=s.vals[c.key];
-cells.push(v==null?cBlank(ref,c.kind==='final'?12:(alt?9:8))
-:cNum(ref,c.kind==='final'?12:(alt?9:8),v));
+const style=c.custom?(alt?29:28):c.kind==='final'?12:(alt?9:8);
+cells.push(v==null?cBlank(ref,style):cNum(ref,style,v));
 }
 });
-const nameLines=portrait?Math.ceil(s.name.length/(widths[1]*1.02)):1;
-rows.push(rowXml(r,portrait?(nameLines>1?31:20):19.5,cells));
+const nameLines=Math.ceil(String(s.name||'').length/Math.max(8,widths[1]*1.18));
+rows.push(rowXml(r,nameLines>1?
+Math.max(H.row,nameLines*layout.fonts.body*1.32+5):H.row,cells));
 });
 const avgRow=last+1;
 const avgCells=[cStr('A'+avgRow,13,'المتوسط'),cBlank('B'+avgRow,13)];
@@ -5145,15 +5590,14 @@ if(c.kind==='level'||c.kind==='symbol'){avgCells.push(cBlank(col+avgRow,13));ret
 avgCells.push(cFormula(col+avgRow,14,
 'IF(COUNT('+col+first+':'+col+last+')=0,"—",AVERAGE('+col+first+':'+col+last+'))'));
 });
-rows.push(rowXml(avgRow,21,avgCells));
+rows.push(rowXml(avgRow,H.avg,avgCells));
 const noteRow=avgRow+1;
 merges.push('A'+noteRow+':'+lastCol+noteRow);
-rows.push(mergedRow(noteRow,portrait?40:28,15,
-'المجاميع والمتوسطات معادلات حية تتحدث مع أي تعديل في الدرجات، '+
-'والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى. '+
-'وثيقة التقويم — أدوات الأستاذ خليل البلوشي.',ncols));
-/* التوقيعات: ثلاثة أقسام أسفل الاستمارة */
-const sigRow=noteRow+2,sigNameRow=sigRow+1;
+rows.push(mergedRow(noteRow,H.note,15,layout.noteText,ncols));
+const spacerRow=noteRow+1;
+rows.push(rowXml(spacerRow,H.spacer,[cBlank('A'+spacerRow,0)]));
+/* التوقيعات: ثلاثة أقسام أسفل الاستمارة، داخل منطقة الطباعة */
+const sigRow=spacerRow+1,sigNameRow=sigRow+1;
 const third=Math.max(1,Math.floor(ncols/3));
 const spans=[[0,third-1],[third,2*third-1],[2*third,ncols-1]];
 const sigLabels=['توقيع المعلم','توقيع المعلم الأول / المشرف','توقيع الإدارة'];
@@ -5164,23 +5608,25 @@ merges.push(L(sp[0])+sigRow+':'+L(sp[1])+sigRow);
 merges.push(L(sp[0])+sigNameRow+':'+L(sp[1])+sigNameRow);
 sigCells.push(cStr(L(sp[0])+sigRow,23,sigLabels[i]+' :'));
 for(let c=sp[0]+1;c<=sp[1];c++)sigCells.push(cBlank(L(c)+sigRow,0));
-sigNameCells.push(cStr(L(sp[0])+sigNameRow,15,
+sigNameCells.push(cStr(L(sp[0])+sigNameRow,24,
 (sigNames[i]?sigNames[i]+'   ':'')+'..............................'));
 for(let c=sp[0]+1;c<=sp[1];c++)sigNameCells.push(cBlank(L(c)+sigNameRow,0));
 });
-rows.push(rowXml(sigRow,24,sigCells));
-rows.push(rowXml(sigNameRow,24,sigNameCells));
+rows.push(rowXml(sigRow,H.sigLabel,sigCells));
+rows.push(rowXml(sigNameRow,H.sigName,sigNameCells));
 return{xml:sheetXml({widths,rows,merges,freeze:4,lastRow:sigNameRow,
-tabColor:'0B4F4A',orientation,footerLabel:group.label,
-filter:'A4:'+lastCol+last}),printTitles:'$1:$4'};
+tabColor:'0B4F4A',orientation:layout.orientation,margins:layout.margins,
+footerLabel:group.label,filter:'A4:'+lastCol+last}),
+printTitles:'$1:$4',printArea:'$A$1:$'+lastCol+'$'+sigNameRow,layout};
 }
 function buildDocWorkbook(doc,orientation){
-const orient=orientation==='landscape'?'landscape':'portrait';
+const orient=docResolveOrientation(doc,orientation);
 const used=new Set();
 const sheets=doc.groups.map(group=>{
 const name=sheetNameFor(group,used);
 return{name,...docSheet(doc,group,orient)};
 });
+const baseLayout=docPrintLayout(doc,docLargestGroup(doc),orient);
 const nowIso=new Date().toISOString().replace(/\.\d+Z$/,'Z');
 const contentTypes='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'+
@@ -5194,7 +5640,7 @@ sheets.map((s,i)=>'<Override PartName="/xl/worksheets/sheet'+(i+1)+'.xml" Conten
 const rootRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+
 '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>'+
-'<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>'+
+'<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>'+
 '</Relationships>';
 const workbook='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '+
@@ -5203,7 +5649,9 @@ const workbook='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<sheets>'+sheets.map((s,i)=>'<sheet name="'+esc(s.name)+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets>'+
 '<definedNames>'+sheets.map((s,i)=>
 '<definedName name="_xlnm.Print_Titles" localSheetId="'+i+'">'+
-esc(quoteSheet(s.name)+'!'+s.printTitles)+'</definedName>').join('')+'</definedNames>'+
+esc(quoteSheet(s.name)+'!'+s.printTitles)+'</definedName>'+
+'<definedName name="_xlnm.Print_Area" localSheetId="'+i+'">'+
+esc(quoteSheet(s.name)+'!'+s.printArea)+'</definedName>').join('')+'</definedNames>'+
 '<calcPr calcId="191029" fullCalcOnLoad="1"/></workbook>';
 const wbRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+
 '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+
@@ -5224,21 +5672,27 @@ return zipStore([
 {name:'docProps/core.xml',data:core},
 {name:'xl/workbook.xml',data:workbook},
 {name:'xl/_rels/workbook.xml.rels',data:wbRels},
-{name:'xl/styles.xml',data:STYLES},
+{name:'xl/styles.xml',data:docStyles(baseLayout.fonts)},
 ...sheets.map((s,i)=>({name:'xl/worksheets/sheet'+(i+1)+'.xml',data:s.xml}))
 ]);
 }
 async function buildDocPdf(doc,orientation){
-const orient=orientation==='landscape'?'landscape':'portrait';
+const orient=docResolveOrientation(doc,orientation);
 const portrait=orient==='portrait';
+const baseLayout=docPrintLayout(doc,docLargestGroup(doc),orient);
 const pages=doc.groups.map(group=>{
 const columns=[
-{label:'م',weight:0.55},
-{label:'اسم الطالب',weight:portrait?3.4:3.0,align:'right'},
+{label:'م',weight:0.48},
+{label:'اسم الطالب',align:'right',
+weight:portrait?Math.max(3.8,Math.min(5,5.6-doc.columns.length*0.07)):
+Math.max(3.2,Math.min(4,4.4-doc.columns.length*0.05))},
 ...doc.columns.map(c=>({label:c.label+(c.max!=null?' ('+c.max+')':''),
-weight:c.kind==='level'||c.kind==='symbol'?0.9:
-portrait?0.92:1.15,
-gold:c.kind==='cont'||c.kind==='total'||c.kind==='groupTotal'}))];
+weight:(c.kind==='cont'||c.kind==='total'?1.2:
+c.kind==='groupTotal'||c.kind==='final'?1.12:
+c.kind==='level'||c.kind==='symbol'?0.85:c.custom?1.08:1)*
+(1+Math.min(0.18,String(c.label||'').length/180)),
+gold:c.kind==='cont'||c.kind==='total'||c.kind==='groupTotal',
+custom:!!c.custom}))];
 const rows=group.students.map((s,i)=>{
 const vals={};
 doc.columns.forEach(c=>{
@@ -5260,28 +5714,41 @@ const avgOf=ci=>{
 const nums=rows.map(r=>r[ci]).filter(v=>v!=='').map(Number);
 return nums.length?(nums.reduce((a,v)=>a+v,0)/nums.length).toFixed(2):'—';
 };
-const avgRow=['المتوسط','',...doc.columns.map((c,i)=>
+const avgRow=['','المتوسط',...doc.columns.map((c,i)=>
 c.kind==='level'||c.kind==='symbol'?'':avgOf(2+i))];
-const metaParts=[];
-if(doc.school)metaParts.push('المدرسة: '+doc.school);
-if(doc.year)metaParts.push('العام الدراسي: '+doc.year);
-metaParts.push('عدد الطلبة: '+group.students.length);
-if(doc.teacher)metaParts.push('المعلم: '+doc.teacher);
+let note='المجاميع والمتوسطات محسوبة من الدرجات المرصودة، والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.';
+if(doc.customTools&&doc.customTools.length){
+note+=' تتضمن الاستمارة أداة إضافية أضافها المعلم ('+docCustomNames(doc)+')';
+if(doc.contMax!=null&&doc.expectedCont!=null&&doc.contMax!==doc.expectedCont)
+note+='، فصار مجموع المستمر '+doc.contMax+' بدل '+doc.expectedCont;
+note+='.';
+}
+const W=portrait?2480:3508,H=portrait?3508:2480;
+const margin=portrait?72:84,top=portrait?430:410;
+const headerH=Math.round(baseLayout.heights.header*300/72);
+const headerFont=Math.round(baseLayout.fonts.header*300/72);
+const sigY=H-(portrait?300:270);
+const noteLines=Math.max(1,Math.ceil(note.length/(portrait?118:168)));
+const noteY=sigY-(noteLines>1?118:72);
+const rowH=Math.min(portrait?96:88,
+(noteY-30-top-headerH)/Math.max(1,rows.length+1));
+const fontSize=Math.max(30,Math.min(baseLayout.fonts.body*300/72,rowH*0.72));
 return{
 title:doc.title,
 subtitle:['المادة: '+doc.subject,'الصف: '+doc.gradeLabel,
 /^شعبة/.test(group.section)?group.section:'الشعبة: '+group.section,
 'الفصل الدراسي: '+doc.semesterLabel].join('   |   '),
-metaLine:metaParts.join('   |   '),
-columns,rows,avgRow,
-note:'المجاميع والمتوسطات محسوبة من الدرجات المرصودة، والأجزاء باقية للتفصيل ولا تُجمع مع مجاميعها مرة أخرى.',
+metaLine:docMetaParts(doc,group).join('   |   '),
+columns,rows,avgRow,note,
 signatures:['توقيع المعلم','توقيع المعلم الأول / المشرف','توقيع الإدارة'],
 signatureName:doc.teacher||'',
-footerLabel:group.label};
+footerLabel:group.label,
+print:{margin,top,headerH,rowH,fontSize,headerFont,
+noteFont:34,noteY,sigY,sigFont:42}};
 });
 return pdfFromPages(pages,orient);
 }
-return{parseExport,parsePdfExport,buildWorkbook,buildPdf,parseStudentFile,buildDocWorkbook,buildDocPdf};
+return{parseExport,parsePdfExport,buildWorkbook,buildPdf,parseStudentFile,buildDocWorkbook,buildDocPdf,docPrintInfo,docResolveOrientation};
 }
 var Org=orgCore();
 function khalilSettings(){
@@ -5424,7 +5891,7 @@ document.body.append(host);
 }
 var root=host.attachShadow({mode:'open'});
 var style=document.createElement('style');
-style.textContent='*{box-sizing:border-box}.p{font-family:Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;background:#fffdf7;color:#1c2b2a;width:min(680px,94vw);max-height:92dvh;overflow:auto;border:2px solid #b98a2f;border-radius:16px;padding:16px;font-size:14px;line-height:1.75;box-shadow:0 18px 50px rgba(11,79,74,.35)}.page{width:100%;max-height:none;box-shadow:none}h2{font-size:20px;margin:0;color:#0b4f4a}.sub{margin:2px 0 10px;color:#5a6b68}button{background:#0e6b62;color:#fff;border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:bold;min-height:46px;cursor:pointer}button.s{background:#e3efec;color:#0b4f4a}button:disabled{background:#b9c4c0;cursor:not-allowed}.bad,.ok,.info,.warn{border-radius:10px;padding:11px;margin:10px 0;white-space:pre-line}.bad{background:#fbeae7;color:#9c2b1e}.ok{background:#e6f4ea;color:#14663f}.info{background:#e3efec}.warn{background:#fdf3d8;color:#8a5a00}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-weight:bold;display:block;margin:10px 0 5px}input,select{width:100%;min-height:46px;font:inherit;border:1.5px solid #0e6b62;border-radius:10px;padding:8px 10px;background:#fff;color:#1c2b2a}input[type=file]{border-style:dashed}.act{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.act button{flex:1 1 200px;min-height:54px;font-size:16px}.stats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.stat{background:#f4e8cd;border:1px solid #ddd3ba;border-radius:12px;padding:6px 12px;font-size:13.5px}.stat b{color:#0b4f4a}.tw{overflow:auto;border:1px solid #ddd3ba;border-radius:10px;margin:10px 0}table{border-collapse:collapse;font-size:12.5px;min-width:100%}th,td{border-bottom:1px solid #e7dfca;padding:6px 7px;text-align:center;white-space:nowrap}th{background:#e3efec;color:#0b4f4a}td:nth-child(2),th:nth-child(2){text-align:start;font-weight:bold}.small{font-size:13px;color:#5a6b68}.orient{border:1.5px solid #0e6b62;border-radius:12px;padding:8px 14px;margin:12px 0}.orient legend{font-weight:bold;color:#0b4f4a;padding:0 6px}.orient label{display:inline-flex;align-items:center;gap:7px;min-height:40px;margin:0 0 0 14px;cursor:pointer}.orient input{width:20px;height:20px;accent-color:#0e6b62}';
+style.textContent='*{box-sizing:border-box}.p{font-family:Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;background:#fffdf7;color:#1c2b2a;width:min(680px,94vw);max-height:92dvh;overflow:auto;border:2px solid #b98a2f;border-radius:16px;padding:16px;font-size:14px;line-height:1.75;box-shadow:0 18px 50px rgba(11,79,74,.35)}.page{width:100%;max-height:none;box-shadow:none}h2{font-size:20px;margin:0;color:#0b4f4a}.sub{margin:2px 0 10px;color:#5a6b68}button{background:#0e6b62;color:#fff;border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:bold;min-height:46px;cursor:pointer}button.s{background:#e3efec;color:#0b4f4a}button:disabled{background:#b9c4c0;cursor:not-allowed}.bad,.ok,.info,.warn{border-radius:10px;padding:11px;margin:10px 0;white-space:pre-line}.bad{background:#fbeae7;color:#9c2b1e}.ok{background:#e6f4ea;color:#14663f}.info{background:#e3efec}.warn{background:#fdf3d8;color:#8a5a00}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-weight:bold;display:block;margin:10px 0 5px}input,select{width:100%;min-height:46px;font:inherit;border:1.5px solid #0e6b62;border-radius:10px;padding:8px 10px;background:#fff;color:#1c2b2a}input[type=file]{border-style:dashed}.act{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.act button{flex:1 1 200px;min-height:54px;font-size:16px}.stats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.stat{background:#f4e8cd;border:1px solid #ddd3ba;border-radius:12px;padding:6px 12px;font-size:13.5px}.stat b{color:#0b4f4a}.tw{overflow:auto;border:1px solid #ddd3ba;border-radius:10px;margin:10px 0}table{border-collapse:collapse;font-size:12.5px;min-width:100%}th,td{border-bottom:1px solid #e7dfca;padding:6px 7px;text-align:center;white-space:nowrap}th{background:#e3efec;color:#0b4f4a}td:nth-child(2),th:nth-child(2){text-align:start;font-weight:bold}.small{font-size:13px;color:#5a6b68}.orient{border:1.5px solid #0e6b62;border-radius:12px;padding:8px 14px;margin:12px 0}.orient legend{font-weight:bold;color:#0b4f4a;padding:0 6px}.orient label{display:inline-flex;align-items:center;gap:7px;min-height:40px;margin:0 0 0 14px;cursor:pointer}.orient input{width:20px;height:20px;accent-color:#0e6b62}.secgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}.secitem{display:flex!important;align-items:center;gap:9px;min-height:48px;margin:0!important;padding:8px 10px;border:1.5px solid #ddd3ba;border-radius:10px;background:#fff;cursor:pointer}.secitem input{width:24px;height:24px;flex:none;accent-color:#0e6b62}.secitem:has(input:checked){border-color:#0e6b62;background:#e3efec}.secitem .cnt{color:#5a6b68;font-size:12.5px}.toolbtns{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.toolbtns button{min-height:42px;padding:8px 14px}.customrow{display:grid;grid-template-columns:1fr 110px auto;gap:8px;align-items:end;margin:8px 0}@media(max-width:560px){.customrow{grid-template-columns:1fr 96px}.customrow button{grid-column:1/-1}}.customrow label{margin:0}.customrow button.s{background:#fbeae7;color:#9c2b1e}';
 root.append(style);
 function el(tag,text,cls){
 var e=document.createElement(tag);
@@ -5434,7 +5901,7 @@ return e;
 }
 var panel=el('div',null,mountEl?'p page':'p');
 panel.append(el('h2','وثيقة التقويم'));
-panel.append(el('p','أرفق بيانات الطلاب Excel أو PDF فتُفرز الشعب كل شعبة منفصلة، واختر استمارة المادة واكتب اسمك، وأسفل كل استمارة توقيعات المعلم والمعلم الأول/المشرف والإدارة. التصدير Excel منظم بمعادلات حية أو PDF صفحة A4 لكل شعبة، والمعالجة محلية ولا رقم مدني في المخرجات.','sub'));
+panel.append(el('p','أرفق بيانات الطلاب Excel أو PDF فتُفرز الشعب كل شعبة منفصلة، ثم علّم الشعب التي تريد طباعتها فقط واختر استمارة المادة واكتب اسمك، وأسفل كل استمارة توقيعات المعلم والمعلم الأول/المشرف والإدارة. التصدير Excel منظم بمعادلات حية أو PDF صفحة A4 كاملة لكل شعبة مختارة، والمعالجة محلية ولا رقم مدني في المخرجات.','sub'));
 var info=el('div');panel.append(info);
 function show(kind,text){info.replaceChildren(el('div',text,kind));}
 var fileLabel=el('label','ملف بيانات الطلاب (Excel أو PDF)');
@@ -5479,10 +5946,37 @@ var w1Wrap=el('div');w1Wrap.append(el('label','نوع الكتابة الأول 
 var w2Wrap=el('div');w2Wrap.append(el('label','نوع الكتابة الثاني (إنجليزية 7-8)'),w2Sel);
 writingWrap.append(w1Wrap,w2Wrap);
 var weightsBox=el('div');panel.append(weightsBox);
+var sectionBox=el('fieldset',null,'orient');
+sectionBox.append(el('legend','الشعب التي تريد طباعتها'));
+sectionBox.append(el('p','علّم شعبك فقط؛ المعاينة وExcel وPDF لن تشمل إلا الشعب المختارة. يُحفظ اختيارك على هذا الجهاز.','small'));
+var sectionBtns=el('div',null,'toolbtns');
+var selectAllBtn=el('button','اختيار الكل','s');selectAllBtn.type='button';
+var selectNoneBtn=el('button','إلغاء الكل','s');selectNoneBtn.type='button';
+sectionBtns.append(selectAllBtn,selectNoneBtn);sectionBox.append(sectionBtns);
+var sectionList=el('div',null,'secgrid');sectionBox.append(sectionList);
+sectionBox.style.display='none';panel.append(sectionBox);
+var customBox=el('fieldset',null,'orient');
+customBox.append(el('legend','أداة تقويم إضافية — من باب الاحتياط'));
+customBox.append(el('p','إن غابت أداة عن الاستمارة المختارة فأضفها باسمها وعظماها؛ تظهر عمودًا مميزًا في المعاينة وExcel وPDF وتدخل المجاميع بمعادلات حية، ويمكنك تعديلها أو حذفها. تُحفظ إضافاتك لهذه المادة على هذا الجهاز.','small'));
+var customForm=el('div',null,'customrow');
+var customNameWrap=el('div');
+var customNameInput=el('input');customNameInput.type='text';
+customNameInput.placeholder='اسم الأداة الإضافية';
+customNameWrap.append(el('label','اسم الأداة'),customNameInput);
+var customMaxWrap=el('div');
+var customMaxInput=el('input');customMaxInput.type='number';
+customMaxInput.min='0.5';customMaxInput.step='0.5';customMaxInput.placeholder='العظمى';
+customMaxWrap.append(el('label','العظمى'),customMaxInput);
+var addCustomBtn=el('button','إضافة أداة');addCustomBtn.type='button';
+customForm.append(customNameWrap,customMaxWrap,addCustomBtn);
+customBox.append(customForm);
+var customList=el('div');customBox.append(customList);
+var customHint=el('p','','small');customBox.append(customHint);
+panel.append(customBox);
 var orientBox=el('fieldset',null,'orient');
-orientBox.append(el('legend','اتجاه الطباعة'));
+orientBox.append(el('legend','اتجاه الطباعة في Excel وPDF'));
 var orientName='docOrient'+Math.random().toString(36).slice(2,8);
-[['portrait','عمودي A4'],['landscape','أفقي A4']].forEach(function(p,i){
+[['auto','تلقائي — يناسب الأعمدة وعدد الطلبة'],['portrait','عمودي A4'],['landscape','أفقي A4']].forEach(function(p,i){
 var lab=el('label');var radio=el('input');
 radio.type='radio';radio.name=orientName;radio.value=p[0];
 if(i===0)radio.checked=true;
@@ -5494,7 +5988,132 @@ var dlP=el('button','تصدير PDF');dlP.disabled=true;
 act.append(dlX,dlP);panel.append(act);
 var preview=el('div');panel.append(preview);
 root.append(panel);
-var data=null,doc=null;
+var data=null,doc=null,selectedSections=null;
+var SECTION_KEY='khalil-doc-sections:v1';
+var CUSTOM_KEY='khalil-doc-custom-tools:v1';
+function sectionKey(g){return g.label+'|'+g.section;}
+function loadSelectedSections(){
+try{
+var v=JSON.parse(localStorage.getItem(SECTION_KEY)||'[]');
+return Array.isArray(v)?v.filter(function(x){return typeof x==='string';}):[];
+}catch(e){return [];}
+}
+function saveSelectedSections(){
+try{localStorage.setItem(SECTION_KEY,
+JSON.stringify(Array.from(selectedSections||[])));}catch(e){}
+}
+function renderSectionList(){
+sectionList.replaceChildren();
+if(!data){sectionBox.style.display='none';return;}
+sectionBox.style.display='';
+data.groups.forEach(function(g){
+var lab=el('label',null,'secitem');
+var cb=el('input');cb.type='checkbox';
+cb.checked=!!(selectedSections&&selectedSections.has(sectionKey(g)));
+cb.setAttribute('aria-label','طباعة '+g.label);
+cb.addEventListener('change',function(){
+if(!selectedSections)selectedSections=new Set();
+if(cb.checked)selectedSections.add(sectionKey(g));
+else selectedSections.delete(sectionKey(g));
+saveSelectedSections();build();
+});
+var txt=el('span',g.label);
+var cnt=el('span','('+g.students.length+' طالبًا)','cnt');
+lab.append(cb,txt,cnt);sectionList.append(lab);
+});
+}
+function initSelection(){
+if(!data){selectedSections=null;renderSectionList();return;}
+var keys=data.groups.map(sectionKey);
+var saved=loadSelectedSections().filter(function(k){
+return keys.indexOf(k)>=0;});
+selectedSections=new Set(saved.length?saved:keys);
+renderSectionList();
+}
+selectAllBtn.addEventListener('click',function(){
+if(!data)return;
+selectedSections=new Set(data.groups.map(sectionKey));
+saveSelectedSections();renderSectionList();build();
+});
+selectNoneBtn.addEventListener('click',function(){
+selectedSections=new Set();
+saveSelectedSections();renderSectionList();build();
+});
+function loadCustomTools(){
+try{
+var v=JSON.parse(localStorage.getItem(CUSTOM_KEY)||'{}');
+if(!v||typeof v!=='object'||Array.isArray(v))return {};
+Object.keys(v).forEach(function(subject){
+if(!Array.isArray(v[subject])){delete v[subject];return;}
+v[subject]=v[subject].filter(function(t){
+return t&&typeof t.name==='string'&&isFinite(Number(t.max));
+}).map(function(t,i){
+return{id:String(t.id||('c'+i)),name:t.name.slice(0,80),
+max:Number(t.max)};
+});
+});
+return v;
+}catch(e){return {};}
+}
+var customToolsBySubject=loadCustomTools();
+function customTools(){
+return customToolsBySubject[subjectSel.value]||[];
+}
+function saveCustomTools(){
+try{localStorage.setItem(CUSTOM_KEY,JSON.stringify(customToolsBySubject));}catch(e){}
+}
+function renderCustomList(){
+customList.replaceChildren();
+var tools=customTools();
+if(!tools.length){
+customHint.textContent='لا أداة إضافية لهذه المادة بعد.';
+return;
+}
+customHint.textContent='الأدوات الإضافية لهذه المادة محفوظة على هذا الجهاز؛ عدّل الاسم أو العظمى مباشرة أو احذف الأداة.';
+tools.forEach(function(tool){
+var row=el('div',null,'customrow');
+var nameWrap=el('div');
+var nameInput=el('input');nameInput.type='text';nameInput.value=tool.name;
+nameInput.setAttribute('aria-label','اسم الأداة الإضافية');
+nameWrap.append(el('label','الأداة الإضافية'),nameInput);
+var maxWrap=el('div');
+var maxInput=el('input');maxInput.type='number';
+maxInput.min='0.5';maxInput.step='0.5';maxInput.value=String(tool.max);
+maxInput.setAttribute('aria-label','عظمى الأداة الإضافية');
+maxWrap.append(el('label','العظمى'),maxInput);
+var delBtn=el('button','حذف الأداة','s');delBtn.type='button';
+nameInput.addEventListener('input',function(){
+tool.name=nameInput.value;saveCustomTools();build();
+});
+maxInput.addEventListener('input',function(){
+tool.max=maxInput.value===''?NaN:Number(maxInput.value);
+saveCustomTools();build();
+});
+delBtn.addEventListener('click',function(){
+var arr=customToolsBySubject[subjectSel.value]||[];
+var idx=arr.indexOf(tool);
+if(idx>=0)arr.splice(idx,1);
+saveCustomTools();renderCustomList();build();
+});
+row.append(nameWrap,maxWrap,delBtn);customList.append(row);
+});
+}
+addCustomBtn.addEventListener('click',function(){
+var name=customNameInput.value.trim();
+var max=Number(customMaxInput.value);
+if(!name||!(max>0)||!isFinite(max)){
+customHint.textContent='اكتب اسم الأداة الإضافية وعظمى أكبر من صفر ثم اضغط «إضافة أداة».';
+return;
+}
+if(!customToolsBySubject[subjectSel.value])
+customToolsBySubject[subjectSel.value]=[];
+customToolsBySubject[subjectSel.value].push({
+id:'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+name:name,max:max});
+saveCustomTools();
+customNameInput.value='';customMaxInput.value='';
+renderCustomList();build();
+});
 function template(){
 var grade=Number(gradeSel.value);
 return TEMPLATES.find(function(t){
@@ -5522,12 +6141,19 @@ cols.push({key:'t'+ti,label:name,max:max,kind:'tool',eff:true,
 match:[key(name)]});
 }
 });
+var customSum=0;
+customTools().forEach(function(tool){
+var max=isFinite(tool.max)&&tool.max>0?tool.max:null;
+if(max!=null)customSum+=max;
+cols.push({key:'custom-'+tool.id,label:tool.name.trim()||'أداة إضافية',
+max:max,kind:'tool',eff:true,custom:true,match:[key(tool.name)]});
+});
 cols.push({key:'cont',label:tpl.final?'مجموع التقويم المستمر':'المجموع الكلي',
-max:tpl.cont,kind:'cont',eff:false,match:[]});
+max:tpl.cont+customSum,kind:'cont',eff:false,match:[]});
 if(tpl.final){
 cols.push({key:'final',label:tpl.english?'Semester Test':'الامتحان النهائي',
 max:tpl.final,kind:'final',eff:false,match:[]});
-cols.push({key:'total',label:'المجموع الكلي',max:tpl.cont+tpl.final,
+cols.push({key:'total',label:'المجموع الكلي',max:tpl.cont+customSum+tpl.final,
 kind:'total',eff:false,match:[]});
 }
 if(tpl.level)cols.push({key:'level',label:'المستوى',max:null,kind:'level',eff:false,match:[]});
@@ -5564,6 +6190,14 @@ return;
 }
 if(data.groups.some(function(g){return !g.section||g.section==='غير محددة';})){
 show('bad','توقف: شعبة غير محددة عند بعض الطلاب في الملف، فلا يمكن فرزهم حسب الشعب. أكمل عمود الشعبة في الملف ثم أعد الإرفاق.');
+return;
+}
+if(!selectedSections)initSelection();
+var selectedGroups=data.groups.filter(function(g){
+return selectedSections.has(sectionKey(g));});
+if(!selectedGroups.length){
+preview.append(el('div','لم تختر أي شعبة للطباعة بعد. علّم شعبة واحدة على الأقل من قائمة «الشعب التي تريد طباعتها» أعلاه، فلن تُصدَّر شعبة غير مختارة.','warn'));
+show('warn','اختر شعبة واحدة على الأقل للطباعة؛ التصدير متوقف حتى تختار.');
 return;
 }
 var cols=columnsOf(tpl);
@@ -5618,7 +6252,12 @@ subject:tpl.subject,gradeLabel:gradeLabel,
 semesterLabel:semSel.value==='1'?'الأول':'الثاني',
 school:schoolInput.value.trim(),year:yearInput.value.trim(),
 teacher:teacherInput.value.trim(),hasFinal:!!tpl.final,columns:cols,
-groups:data.groups.map(function(g){
+customTools:customTools().map(function(t){
+return{name:t.name.trim(),max:t.max};}),
+expectedCont:tpl.cont,
+contMax:cols.filter(function(c){return c.eff;})
+.reduce(function(a,c){return a+(c.max||0);},0),
+groups:selectedGroups.map(function(g){
 return{label:g.label,section:g.section,
 students:g.students.map(function(s){
 var vals={};
@@ -5642,8 +6281,31 @@ if(unmapped.length)warnings.push('أدوات في الملف لا يقابلها
 tpl.subject+' فلن تظهر: '+unmapped.map(function(t){return t.name;}).join('، ')+'.');
 if(blankCols.length&&data.tools.length)warnings.push('أعمدة استمارة بلا مقابل في الملف ستُترك فارغة للرصد: '+
 blankCols.map(function(c){return c.label;}).join('، ')+'.');
-if(!effKnown)warnings.push('عظمى بعض الأدوات غير مكتوبة بعد؛ اكتبها في حقول الأوزان بحيث يجمع المستمر '+tpl.cont+'.');
-else if(Math.abs(effSum-tpl.cont)>0.001)
+var customIssues=[];
+var seenCustom={};
+customTools().forEach(function(tool){
+var nm=tool.name.trim();
+if(!nm)customIssues.push('أداة إضافية بلا اسم');
+else if(seenCustom[key(nm)])customIssues.push('أداة إضافية مكررة الاسم: '+nm);
+seenCustom[key(nm)]=true;
+if(!(tool.max>0)||!isFinite(tool.max))
+customIssues.push('عظمى غير صالحة للأداة الإضافية: '+(nm||'بلا اسم'));
+if(nm&&cols.some(function(c){
+return !c.custom&&key(c.label)===key(nm);}))
+customIssues.push('اسم الأداة الإضافية يطابق عمودًا موجودًا في الاستمارة: '+nm);
+});
+if(customIssues.length)warnings.push('راجع الأداة الإضافية قبل التصدير: '+
+customIssues.join('؛ ')+'.');
+if(customTools().length&&Math.abs(effSum-tpl.cont)>0.001)
+warnings.push('تنبيه مجموع الاستمارة: صار مجموع أدوات '+
+(tpl.final?'التقويم المستمر ':'الاستمارة ')+effSum+' بدل '+tpl.cont+
+' بسبب الأداة الإضافية ('+customTools().map(function(t){
+return t.name.trim()+' '+t.max;}).join('، ')+
+')، وسيظهر عمود المجموع بعظمى '+effSum+
+(tpl.final?' والمجموع الكلي بعظمى '+(effSum+tpl.final):'')+
+'. التصدير ممكن، فراجع هذا التغيّر قبل الطباعة والاعتماد.');
+if(!effKnown)warnings.push('عظمى بعض الأدوات غير مكتوبة بعد؛ اكتبها في حقول الأوزان أو عظمى الأداة الإضافية بحيث تكتمل الاستمارة.');
+else if(!customTools().length&&Math.abs(effSum-tpl.cont)>0.001)
 warnings.push('مجموع عظمى أدوات الاستمارة ('+effSum+') لا يساوي '+
 (tpl.final?'المستمر ':'المجموع ')+tpl.cont+'؛ راجع الأوزان قبل التصدير.');
 /* المعاينة */
@@ -5653,9 +6315,19 @@ var s=el('span',null,'stat');
 var b=el('b',label+': ');s.append(b,document.createTextNode(value));
 stats.append(s);
 }
+var selectedStudents=doc.groups.reduce(function(a,g){
+return a+g.students.length;},0);
+var printInfo=null;
+try{printInfo=Org.docPrintInfo(doc,orientation());}catch(e){}
 chip('المادة',tpl.subject);chip('الصف',gradeLabel);
-chip('الفصل',doc.semesterLabel);chip('الشعب',String(doc.groups.length));
-chip('الطلبة',String(data.totalStudents));
+chip('الفصل',doc.semesterLabel);
+chip('الشعب المختارة',doc.groups.length+' من '+data.groups.length);
+chip('طلبة المختارة',String(selectedStudents));
+if(printInfo)chip('الطباعة A4',
+(printInfo.orientation==='landscape'?'أفقية':'عمودية')+'، '+
+printInfo.columns+' عمودًا، خط Excel '+printInfo.bodyFont+
+' وارتفاع الصف '+printInfo.rowHeight.toFixed(1)+' نقطة لأكبر شعبة ('+
+printInfo.students+' طالبًا)');
 chip('الأعمدة',cols.map(function(c){
 return c.label+(c.max!=null?' ('+c.max+')':'');}).join('، '));
 preview.append(stats);
@@ -5670,18 +6342,24 @@ tbody.append(tr);
 });
 table.append(tbody);tw.append(table);preview.append(tw);
 warnings.forEach(function(w){preview.append(el('div',w,'warn'));});
-preview.append(el('p','راجع المعاينة ثم صدّر: Excel ورقة لكل شعبة بمعادلات مجاميع حية وصف متوسط وتوقيعات، وPDF صفحة A4 لكل شعبة بالتوقيعات نفسها.','small'));
-var canExport=effKnown&&Math.abs(effSum-tpl.cont)<=0.001;
+preview.append(el('p','راجع المعاينة ثم صدّر: Excel ورقة A4 كاملة لكل شعبة مختارة بمعادلات مجاميع حية وصف متوسط وتوقيعات، وPDF صفحة A4 لكل شعبة مختارة بالتوقيعات نفسها. الشعب غير المختارة لا تظهر في المعاينة ولا في أي تصدير.','small'));
+var canExport=effKnown&&!customIssues.length&&
+(customTools().length>0||Math.abs(effSum-tpl.cont)<=0.001);
 dlX.disabled=!canExport;dlP.disabled=!canExport;
 if(!canExport)
-show('warn','المعاينة جاهزة، والتصدير متوقف حتى تكتمل أوزان الأدوات ويجمع المستمر '+tpl.cont+'.');
-else show('ok','جاهزة للتصدير: '+doc.groups.length+' شعبة، '+data.totalStudents+
-' طالبًا، استمارة '+tpl.subject+' للصف '+gradeLabel+'.');
+show('warn','المعاينة جاهزة للشعب المختارة، والتصدير متوقف حتى تكتمل أوزان الأدوات وتصح الأداة الإضافية إن وُجدت.');
+else show('ok','جاهزة للتصدير: '+doc.groups.length+' شعبة مختارة من '+
+data.groups.length+'، '+selectedStudents+' طالبًا، استمارة '+
+tpl.subject+' للصف '+gradeLabel+
+(customTools().length?'، مع أداة إضافية تدخل المجاميع':'')+'.');
 }
 function orientation(){
 var r=root.querySelector('input[name="'+orientName+'"]:checked');
-return r&&r.value==='landscape'?'landscape':'portrait';
+return r&&(r.value==='landscape'||r.value==='portrait')?r.value:'auto';
 }
+root.querySelectorAll('input[name="'+orientName+'"]').forEach(function(radio){
+radio.addEventListener('change',build);
+});
 function download(bytes,type,name){
 var blob=new Blob([bytes],{type:type});
 var url=URL.createObjectURL(blob);
@@ -5691,7 +6369,7 @@ setTimeout(function(){URL.revokeObjectURL(url);},4000);
 }
 fileInput.addEventListener('change',async function(){
 var file=fileInput.files&&fileInput.files[0];
-data=null;build();
+data=null;selectedSections=null;renderSectionList();build();
 if(!file)return;
 var isPdf=/\.pdf$/i.test(file.name),isXlsx=/\.xlsx$/i.test(file.name);
 if(!isPdf&&!isXlsx){
@@ -5704,9 +6382,9 @@ var buf=await file.arrayBuffer();
 data=await Org.parseStudentFile(buf,isPdf);
 if(data.meta.teacher&&!teacherInput.value)teacherInput.value=data.meta.teacher;
 if(data.meta.school&&!schoolInput.value)schoolInput.value=data.meta.school;
-renderWeights();build();
+renderWeights();initSelection();build();
 }catch(err){
-data=null;
+data=null;selectedSections=null;renderSectionList();
 show('bad',err&&err.message?err.message:'تعذّرت قراءة الملف.');
 }
 });
@@ -5717,7 +6395,7 @@ w1Sel.value='Narrative';w2Sel.value='Evaluative';
 }else if(template()&&template().writingTypes){
 w1Sel.value='Letters and Emails';w2Sel.value='Informative';
 }
-renderWeights();build();
+renderWeights();renderCustomList();build();
 });
 });
 [w1Sel,w2Sel].forEach(function(sel){sel.addEventListener('change',build);});
@@ -5732,7 +6410,7 @@ try{
 download(Org.buildDocWorkbook(doc,orientation()),
 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 'وثيقة-التقويم-'+doc.subject+'.xlsx');
-show('ok','نُزّلت وثيقة التقويم Excel: ورقة لكل شعبة بمعادلات حية وصف متوسط وتوقيعات المعلم والمعلم الأول/المشرف والإدارة. افتحها وراجعها قبل الطباعة.');
+show('ok','نُزّلت وثيقة التقويم Excel: '+doc.groups.length+' ورقة للشعب المختارة فقط، كل ورقة A4 كاملة بمعادلات حية وصف متوسط وتوقيعات المعلم والمعلم الأول/المشرف والإدارة. افتحها وراجعها قبل الطباعة.');
 }catch(e){show('bad','تعذّر توليد Excel في هذا المتصفح.');}
 });
 dlP.addEventListener('click',async function(){
@@ -5741,11 +6419,11 @@ dlP.disabled=true;show('info','جارٍ توليد وثيقة التقويم PDF
 try{
 download(await Org.buildDocPdf(doc,orientation()),'application/pdf',
 'وثيقة-التقويم-'+doc.subject+'.pdf');
-show('ok','نُزّلت وثيقة التقويم PDF: صفحة A4 لكل شعبة بالتوقيعات أسفلها. افتحها وراجعها قبل الطباعة.');
+show('ok','نُزّلت وثيقة التقويم PDF: '+doc.groups.length+' صفحة A4 للشعب المختارة فقط بالتوقيعات أسفل كل صفحة. افتحها وراجعها قبل الطباعة.');
 }catch(e){show('bad','تعذّر توليد PDF في هذا المتصفح.');}
 finally{dlP.disabled=false;}
 });
-renderWeights();
+renderWeights();renderCustomList();
 return host;
 })(Org,khalilSettings,saveKhalilSettings);
 })();(function khalilPanelChrome(id,title,noFile){var d=document,h=d.getElementById(id);if(!h||!h.shadowRoot)return;var r=h.shadowRoot,p=r.querySelector('.p'),top=r.querySelector('.top');if(!p||!top||top.dataset.ktChrome)return;top.dataset.ktChrome='1';function el(t,c,s){var e=d.createElement(t);if(c)e.className=c;if(s)e.style.cssText=s;return e;}p.style.maxHeight='92dvh';p.style.maxWidth='calc(100vw - 16px)';h.style.top=h.style.left='8px';var cs=getComputedStyle(p),pt=parseFloat(cs.paddingTop)+'px',ps=parseFloat(cs.paddingLeft)+'px';top.style.cssText='position:sticky;top:-'+pt+';margin:-'+pt+' -'+ps+' 10px;'+'padding:10px '+ps+';background:'+cs.backgroundColor+';z-index:30;display:flex;'+'justify-content:space-between;gap:10px;align-items:flex-start;'+'border-bottom:2px solid #b98a2f;border-radius:14px 14px 0 0';var old=top.querySelector('button');if(old)old.remove();function btn(txt,label,fn,style){var b=el('button','s',style||'min-width:48px;min-height:48px;padding:6px 12px;font-size:22px;line-height:1;flex:none');b.type='button';b.textContent=txt;b.title=label;b.setAttribute('aria-label',label);b.onclick=fn;return b;}var init=new Map(),SEL='textarea,input[type=text],input[type=number],input[type=datetime-local]';function snap(scope){scope.querySelectorAll(SEL).forEach(function(f){if(!init.has(f))init.set(f,f.value);});}snap(p);if(window.MutationObserver)new window.MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.matches&&n.matches(SEL)&&!init.has(n))init.set(n,n.value);if(n.querySelectorAll)snap(n);});});}).observe(p,{childList:true,subtree:true});function dirty(){if(!noFile){var files=p.querySelectorAll('input[type=file]');for(var i=0;i<files.length;i++)if(files[i].files&&files[i].files.length)return true;}if(p.querySelector('.ack input'))return true;var bad=false;p.querySelectorAll(SEL).forEach(function(f){if(f.id==='bulk'||f.classList.contains('student-search'))return;if(init.has(f)?f.value!==init.get(f):!!(f.value&&f.value.trim()))bad=true;});return bad;}var bar=el('div',null,'display:none;align-items:center;gap:10px;background:#0b4f4a;'+'color:#faf6ec;border:2px solid #b98a2f;border-radius:999px;padding:6px 8px 6px 16px;'+'font:700 15px Tahoma,Arial,sans-serif;box-shadow:0 12px 34px rgba(11,79,74,.35);direction:rtl');var name=el('span',null,'min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap');name.textContent=title;bar.appendChild(name);var scroll=0,hostCss='';function minimize(){scroll=p.scrollTop;hostCss=h.style.cssText;p.style.display='none';bar.style.display='flex';h.style.cssText='position:fixed;left:10px;'+'bottom:calc(10px + env(safe-area-inset-bottom,0px));'+'z-index:2147483647;direction:rtl;max-width:calc(100vw - 20px)';}function restore(){h.style.cssText=hostCss;bar.style.display='none';p.style.display='';p.scrollTop=scroll;}var ov=el('div',null,'position:fixed;inset:0;z-index:2147483647;'+'background:rgba(11,79,74,.45);display:none;align-items:center;'+'justify-content:center;padding:16px;direction:rtl');ov.setAttribute('role','alertdialog');ov.setAttribute('aria-label','تأكيد إغلاق '+title);var card=el('div',null,'background:#fffdf7;color:#1c2b2a;border:2px solid #b98a2f;'+'border-radius:16px;padding:18px;max-width:min(430px,94vw);'+'font:15px/1.8 Tahoma,Arial,sans-serif;box-shadow:0 18px 50px rgba(11,79,74,.4)');var msg=el('p',null,'margin:0 0 14px');msg.textContent='عندك عمل داخل «'+title+'» قد يضيع بإغلاقها الآن: '+'ملف مرفق أو معاينة لم تُنفَّذ أو نص لم يُحفظ. صغّرها بـ«—» إن أردت إبقاءه.';var act=el('div',null,'display:flex;gap:8px;flex-wrap:wrap');var keep=btn('إبقاء اللوحة','إبقاء اللوحة',function(){ov.style.display='none';},'min-height:48px;padding:10px 16px');var yes=btn('إغلاق رغم ذلك','إغلاق رغم ذلك',function(){h.remove();},'min-height:48px;padding:10px 16px;background:#9c2b1e;color:#fff');act.append(keep,yes);card.append(msg,act);ov.appendChild(card);ov.addEventListener('click',function(e){if(e.target===ov)ov.style.display='none';});ov.addEventListener('keydown',function(e){if(e.key==='Escape')ov.style.display='none';});function close(){if(!dirty()){h.remove();return;}if(bar.style.display==='flex')restore();ov.style.display='flex';keep.focus();}var box=el('div',null,'display:flex;gap:8px;flex:none');box.append(btn('—','تصغير '+title,minimize),btn('×','إغلاق '+title,close));top.appendChild(box);bar.append(btn('استعادة','استعادة '+title,restore,'min-height:44px;padding:8px 16px;background:#b98a2f;color:#fff;border-radius:999px'),btn('×','إغلاق '+title,close,'min-width:44px;min-height:44px;padding:6px 10px;font-size:20px;line-height:1;border-radius:999px'));r.append(bar,ov);})('khalil-doc-host','وثيقة التقويم');
